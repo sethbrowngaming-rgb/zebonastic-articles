@@ -10,6 +10,7 @@ Each folder holds the article page, its charts and tables (`images/`), a 9:16 sh
 
 | Date | Article | Folder |
 |---|---|---|
+| Dec 1, 2026 | [The Cancelled Next Fest](https://sethbrowngaming-rgb.github.io/zebonastic-articles/next-fest-cancellation-2026/next-fest-cancellation.html) | [`next-fest-cancellation-2026`](next-fest-cancellation-2026) |
 | Nov 29, 2026 | [Don't Nod's Going-Concern Warning](https://sethbrowngaming-rgb.github.io/zebonastic-articles/dont-nod-safeguard-2026/dont-nod-going-concern.html) | [`dont-nod-safeguard-2026`](dont-nod-safeguard-2026) |
 | Nov 23, 2026 | [What 49.9% Counts](https://sethbrowngaming-rgb.github.io/zebonastic-articles/steam-ai-disclosures-2026/steam-ai-disclosures.html) | [`steam-ai-disclosures-2026`](steam-ai-disclosures-2026) |
 | Nov 22, 2026 | [The Restraint Question](https://sethbrowngaming-rgb.github.io/zebonastic-articles/dlss5-hogwarts-legacy-2026/the-restraint-question.html) | [`dlss5-hogwarts-legacy-2026`](dlss5-hogwarts-legacy-2026) |

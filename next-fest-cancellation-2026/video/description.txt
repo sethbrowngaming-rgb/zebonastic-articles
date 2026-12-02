@@ -1,0 +1,11 @@
+Title: Why Valve Cancelled the February 2027 Steam Next Fest (What the Evidence Shows)
+
+On November 30, 2026, Valve cancelled the February 2027 Steam Next Fest. Its stated reasons, as reported: a substantial increase in games and content, slow reviews and a surge of new partners. On November 3, Valve said reviews were taking up to 12 business days against a 3 to 5 day target.
+
+SteamDB figures cited on Nov 18 show 27,286 Steam releases in 2026 so far against 21,185 in all of 2025. AI-flagged releases carry most or all of the net growth in two datasets. But Valve's announcement doesn't name AI, and no source shows what is actually filling the review queue. The next Next Fest is aimed at June 14, 2027, a 238-day gap from October.
+
+Full article with sources, charts and claim ledger: [PASTE ARTICLE LINK HERE]
+
+Sources include Valve's Steamworks posts, 80.lv, Notebookcheck, GamingOnLinux (citing SteamDB), next.ink, PC Gamer and GamesRadar. Every source is listed in the article.
+
+#Steam #NextFest #GameDev #IndieDev #PCGaming
