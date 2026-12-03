@@ -10,6 +10,7 @@ Each folder holds the article page, its charts and tables (`images/`), a 9:16 sh
 
 | Date | Article | Folder |
 |---|---|---|
+| Dec 3, 2026 | [The Removed Gate](https://sethbrowngaming-rgb.github.io/zebonastic-articles/xbox-dev-overhaul-2026/xbox-dev-overhaul.html) | [`xbox-dev-overhaul-2026`](xbox-dev-overhaul-2026) |
 | Dec 2, 2026 | [The Unsigned Sale](https://sethbrowngaming-rgb.github.io/zebonastic-articles/arkane-lyon-sale-2026/arkane-lyon-sale.html) | [`arkane-lyon-sale-2026`](arkane-lyon-sale-2026) |
 | Dec 1, 2026 | [The Cancelled Next Fest](https://sethbrowngaming-rgb.github.io/zebonastic-articles/next-fest-cancellation-2026/next-fest-cancellation.html) | [`next-fest-cancellation-2026`](next-fest-cancellation-2026) |
 | Nov 29, 2026 | [Don't Nod's Going-Concern Warning](https://sethbrowngaming-rgb.github.io/zebonastic-articles/dont-nod-safeguard-2026/dont-nod-going-concern.html) | [`dont-nod-safeguard-2026`](dont-nod-safeguard-2026) |
