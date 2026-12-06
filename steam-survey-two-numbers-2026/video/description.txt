@@ -1,0 +1,11 @@
+Title: Steam Ranks the RTX 5070 First, But Two Sets of Numbers Circulated: What the Survey Can and Cannot Say
+
+Valve's November 2026 Steam survey puts the GeForce RTX 5070 first among graphics cards. Valve's page shows 3.91% for the 5070 and 3.74% for the RTX 3060. Other outlets printed 3.68% and 3.57%. Every set I found ranks the 5070 first, by 0.11 to 0.17 percentage points.
+
+What the sources do not establish: which Valve view each outlet used, how many systems answered, and why the Simplified Chinese client share moved in February and September, when the 5070 also led. Valve's pages give no sample size. The language association rests on five months and is not a proven cause.
+
+Full article with sources, charts, tables and claim ledger: [PASTE ARTICLE LINK HERE]
+
+Sources include Valve's survey and video-card pages, Notebookcheck, PC Gamer, TechPowerUp, TheFPSReview, Tom's Hardware and others. Every source is listed in the article.
+
+#Steam #RTX5070 #PCGaming #HardwareSurvey #GamingNews
