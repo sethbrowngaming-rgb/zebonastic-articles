@@ -1,0 +1,13 @@
+Title: Google Play trader status: what actually becomes public in 2027
+
+Google Play developer accounts have to declare "trader" or "non-trader" by February 1, 2027. From March 1, individual traders show a phone number and an address to users everywhere.
+
+- Already selling apps or in-app purchases from a personal account? Google's rules already require your address to be public. The phone number is what's new.
+- Ad revenue only, declaring as a trader? Both appear to be new. That is my reading of Google's help pages, not a Google statement.
+- Google says it is exploring ways to show less. No change had been announced as of December 7, 2026.
+
+Full article with sources and claim ledger: [PASTE ARTICLE LINK HERE]
+
+Based on Google's and Apple's help pages, EU and UK legal texts and industry reporting, as of December 7, 2026. Not legal advice.
+
+#GooglePlay #AndroidDev #IndieDev #GameDev #Shorts
