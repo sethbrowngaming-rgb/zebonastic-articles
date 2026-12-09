@@ -1,0 +1,21 @@
+TITLE
+UK loot box rules: "not fully effective." Read the 45% carefully.
+
+DESCRIPTION
+On December 4, 2026, the UK government published research it had commissioned on the games industry's voluntary loot box rules and said the measures have not been fully effective. The trade body Ukie agreed to drive a four-point plan.
+
+What researchers found in 13 games with paid loot boxes:
+- Age checks were self-declared only
+- No game checked age again at the point of purchase
+- Only 2 of 8 mobile games showed odds for every loot box found
+
+About the 45%: the government's headline says 45% of children have spent money on loot boxes. That figure comes from a convenience sample of pupils in 20 schools, and the report says it can't be used to estimate a national rate.
+
+What's next: Ukie's implementation plan is due in late January 2027, with progress reports 6 and 12 months later. If progress falls short, the government says it will consider legislation.
+
+Full article with sources and claim ledger:
+[PASTE ARTICLE LINK HERE]
+
+Narration is a synthetic voice.
+
+#lootboxes #gamedev #indiedev #gamingnews #pegi
