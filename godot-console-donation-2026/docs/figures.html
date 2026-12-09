@@ -1,0 +1,131 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#3d3929;font-family:"DM Sans",Helvetica,Arial,sans-serif}
+.f{width:920px;padding:30px 30px 24px;background:#faf9f5}
+h3{margin:0 0 6px;font-family:Poppins,Helvetica,sans-serif;font-weight:700;font-size:28px;line-height:1.2}
+p.s{margin:0 0 20px;font-size:18px;line-height:1.4;color:#6b6652}
+p.n{margin:16px 0 0;font-size:15px;line-height:1.45;color:#6b6652}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:17px;line-height:1.35}
+th{background:#3d3929;color:#faf9f5;text-align:left;padding:11px 12px;font-size:16px;font-family:Poppins,sans-serif;font-weight:700;vertical-align:bottom}
+td{border:2px solid #3d3929;padding:11px 12px;vertical-align:top;background:#fff;overflow-wrap:break-word}
+td.h{font-weight:700;background:#f0eee4}
+td.flag{background:#f6dfd5;font-weight:700}
+/* stack */
+.stack{display:flex;flex-direction:column;gap:8px}
+.ly{display:grid;grid-template-columns:52px 1fr 220px;border:3px solid #3d3929;background:#fff;min-height:78px}
+.ly .num{display:flex;align-items:center;justify-content:center;background:#3d3929;color:#faf9f5;font-family:Poppins,sans-serif;font-weight:700;font-size:24px}
+.ly .tx{padding:12px 16px;font-size:16px;line-height:1.35}
+.ly .tx b{display:block;font-family:Poppins,sans-serif;font-size:20px;margin-bottom:2px}
+.ly .st{display:flex;align-items:center;justify-content:center;text-align:center;border-left:3px solid #3d3929;font-weight:700;font-size:17px;padding:6px 10px;background:#f0eee4}
+.ly.ch{border-color:#a94a2b;border-width:5px}
+.ly.ch .num{background:#a94a2b}
+.ly.ch .st{background:#d97757;color:#1f1d14;border-left-color:#a94a2b;font-size:20px}
+/* bars */
+.bar{display:grid;grid-template-columns:190px 1fr;align-items:center;margin:7px 0}
+.bar .k{font-size:17px;font-weight:700;text-align:right;padding-right:14px}
+.bar .tr{display:flex;align-items:center;gap:10px}
+.bar .b{height:32px;background:#3d3929}
+.bar .b.pro{background:#d97757}
+.bar .v{font-family:Poppins,sans-serif;font-weight:700;font-size:18px;white-space:nowrap}
+.grp{font-family:Poppins,sans-serif;font-weight:700;font-size:19px;margin:18px 0 6px;border-bottom:3px solid #3d3929;padding-bottom:4px}
+.after{margin-top:20px;border:4px dashed #a94a2b;padding:14px 18px;font-size:19px;font-weight:700;line-height:1.35}
+/* gap */
+.gap{display:grid;grid-template-columns:270px 1fr 150px;border:3px solid #3d3929}
+.gap>div{padding:12px 14px;border-bottom:2px solid #3d3929;font-size:17px;line-height:1.35;background:#fff;display:flex;align-items:center}
+.gap .hd{background:#3d3929;color:#faf9f5;font-family:Poppins,sans-serif;font-weight:700;font-size:16px}
+.gap .r{font-weight:700;background:#f0eee4}
+.gap .open{background:#3d3929;color:#faf9f5;font-weight:700;justify-content:center;text-align:center}
+.gap .closed{background:repeating-linear-gradient(135deg,#d97757 0 10px,#e59a81 10px 20px);font-weight:700;color:#1f1d14;justify-content:center;text-align:center}
+.gap .wait{background:#faf9f5;border-style:dashed;font-weight:700;justify-content:center;text-align:center}
+.gap>div:nth-last-child(-n+3){border-bottom:0}
+/* timeline */
+.tl{display:grid;grid-template-columns:190px 34px 1fr}
+.tl .d{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;text-align:right;padding:12px 16px 12px 0}
+.tl .l{position:relative}
+.tl .l:before{content:"";position:absolute;left:15px;top:0;bottom:0;width:4px;background:#3d3929}
+.tl .l:after{content:"";position:absolute;left:7px;top:17px;width:20px;height:20px;background:#faf9f5;border:4px solid #3d3929;border-radius:50%}
+.tl .t{font-size:18px;line-height:1.35;padding:13px 0 16px 14px}
+.tl .t small{display:block;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#6b6652;margin-bottom:2px;font-weight:700}
+.tl .ev.l:after{background:#d97757;border-color:#d97757}
+.tl .ev.d{color:#a94a2b}.tl .ev.t{font-weight:700}
+</style></head><body>
+
+<div class="f" id="fig1"><h3>What the donation touches</h3><p class="s">For a team releasing its own game. Only layer 3 is changed by the December 4 donation.</p>
+<div class="stack">
+<div class="ly"><div class="num">1</div><div class="tx"><b>Platform-holder approval</b>To use the port, you must be authorized by the console maker. [1][2]</div><div class="st">Still required</div></div>
+<div class="ly"><div class="num">2</div><div class="tx"><b>Confidentiality terms</b>Port source access is restricted under NDA. [2]</div><div class="st">Still applies</div></div>
+<div class="ly ch"><div class="num">3</div><div class="tx"><b>The console port itself</b>Foundation owns and maintains it; no software licensing fee for approved developers. Targeted for 2027. [1][2]</div><div class="st">Changes</div></div>
+<div class="ly"><div class="num">4</div><div class="tx"><b>Development hardware</b>May still cost money [2]. Separately, ID@Xbox members can now use a retail Xbox. [8]</div><div class="st">Not covered</div></div>
+<div class="ly"><div class="num">5</div><div class="tx"><b>Adapting your game</b>Each platform still needs work on your side, even with a ready engine port. [3]</div><div class="st">Still yours</div></div>
+<div class="ly"><div class="num">6</div><div class="tx"><b>Release checks</b>Xbox says identity, legal, safety and certification checks remain. [8]</div><div class="st">Still required</div></div>
+</div>
+<p class="n">PlayStation and Nintendo certification rules were not read for this article. Numbers in brackets refer to the article's source list.</p></div>
+
+<div class="f" id="fig2"><h3>The line item that goes away</h3><p class="s">W4 Consoles yearly subscription prices as announced December 11, 2023, in US dollars per team. [6]</p>
+<div class="grp">Starter (team of up to 8)</div>
+<div class="bar"><div class="k">1 platform</div><div class="tr"><div class="b" style="width:48px"></div><div class="v">$800</div></div></div>
+<div class="bar"><div class="k">2 platforms</div><div class="tr"><div class="b" style="width:90px"></div><div class="v">$1,500</div></div></div>
+<div class="bar"><div class="k">3 platforms</div><div class="tr"><div class="b" style="width:120px"></div><div class="v">$2,000</div></div></div>
+<div class="grp">Pro (team of up to 20)</div>
+<div class="bar"><div class="k">1 platform</div><div class="tr"><div class="b pro" style="width:240px"></div><div class="v">$4,000</div></div></div>
+<div class="bar"><div class="k">2 platforms</div><div class="tr"><div class="b pro" style="width:450px"></div><div class="v">$7,500</div></div></div>
+<div class="bar"><div class="k">3 platforms</div><div class="tr"><div class="b pro" style="width:600px"></div><div class="v">$10,000</div></div></div>
+<div class="after">Foundation plan, targeted for 2027: no software licensing fee for approved developers. [1][2]</div>
+<p class="n">Enterprise pricing was custom and is not shown. Announced prices; later changes, discounts and monthly surcharges are not tracked here. This is the license fee only, not the cost of a console release.</p></div>
+
+<div class="f" id="fig3"><h3>Routes for a team with no W4 license today</h3><p class="s">From the pages retrieved December 7–8, 2026. Building for a console yourself still needs platform-holder approval.</p>
+<div class="gap">
+<div class="hd">Route</div><div class="hd">What the sources say</div><div class="hd">Status</div>
+<div class="r">New W4 Consoles subscription</div><div>W4 no longer offers standalone licenses or subscriptions. [2]</div><div class="closed">Closed</div>
+<div class="r">Foundation's free ports</div><div>General availability targeted for 2027, subject to platform approvals. [2]</div><div class="wait">Not yet</div>
+<div class="r">W4 services agreement</div><div>Earlier port access can be requested. Price not published on the page. [2]</div><div class="open">Open (paid)</div>
+<div class="r">Porting house or other provider</div><div>Godot's console page lists several companies, some of which also publish. [3] Terms not checked.</div><div class="open">Listed</div>
+<div class="r">Build your own port</div><div>Possible with SDK access, per Godot's documentation. [5]</div><div class="open">Open</div>
+</div>
+<p class="n">Existing W4 customers keep support under their current agreements. [2]</p></div>
+
+<div class="f" id="fig4"><h3>How the console question moved</h3><p class="s">Selected dated statements. Not to scale.</p>
+<div class="tl">
+<div class="d">Nov 7, 2022</div><div class="l"></div><div class="t"><small>Defold</small>Monthly fee for Nintendo Switch build tools removed [11]</div>
+<div class="d">Aug 6, 2023</div><div class="l"></div><div class="t"><small>W4 Games</small>Early access program for W4 Consoles announced [14]</div>
+<div class="d">Dec 11, 2023</div><div class="l"></div><div class="t"><small>W4 Games</small>Subscription pricing announced [6]</div>
+<div class="d">Sep 3, 2024</div><div class="l"></div><div class="t"><small>Godot Foundation</small>No active plans for console ports; open-source licensing named the deal breaker [4]</div>
+<div class="d">Oct 12, 2026</div><div class="l"></div><div class="t"><small>Defold</small>Xbox support added, free to approved developers [10]</div>
+<div class="d">Dec 2, 2026</div><div class="l"></div><div class="t"><small>Xbox</small>Retail consoles usable as devkits for ID@Xbox members [8]</div>
+<div class="d ev">Dec 4, 2026</div><div class="l ev"></div><div class="t ev"><small>Godot Foundation and W4</small>Donation of console porting technology announced [1]</div>
+<div class="d">2027</div><div class="l"></div><div class="t"><small>Target</small>Rollout of the Foundation's console ports, no exact date [1][2]</div>
+</div></div>
+
+<div class="f" id="table1"><h3>Table 1. Three official pages, side by side</h3><p class="s">Highlighted cells are where the wording does not line up.</p>
+<table><colgroup><col style="width:170px"><col><col><col></colgroup>
+<tr><th>Question</th><th>Foundation announcement, Dec 4 [1]</th><th>W4 consoles page [2]</th><th>Godot consoles page [3]</th></tr>
+<tr><td class="h">Platforms</td><td class="flag">PS5 and Xbox Series X|S in the near future; working on Switch; Switch 2 not mentioned</td><td class="flag">Donation covers PS5, Xbox Series X|S, Switch and Switch 2</td><td>W4 middleware named for Switch, Xbox Series X|S and PS5</td></tr>
+<tr><td class="h">When</td><td>Sometime in 2027</td><td>Targeting 2027, subject to platform approvals</td><td>Sometime in 2027</td></tr>
+<tr><td class="h">Engineering time cited</td><td class="flag">Five years</td><td class="flag">More than three years</td><td>Not stated</td></tr>
+<tr><td class="h">W4 as seller</td><td>W4 stays the recommended enterprise service partner</td><td class="flag">No standalone licenses or subscriptions</td><td class="flag">Still says W4 offers official middleware ports</td></tr>
+</table></div>
+
+<div class="f" id="table2"><h3>Table 2. The 2024 barriers, revisited</h3><p class="s">What the Foundation named in September 2024 against what the December 2026 pages say.</p>
+<table><colgroup><col style="width:170px"><col><col></colgroup>
+<tr><th>Barrier (2024)</th><th>Position then [4]</th><th>December 2026 [1][2]</th></tr>
+<tr><td class="h">Legal liability</td><td>Foundation could not accept the liability that approved middleware providers accept</td><td class="flag">Neither page read says who carries it</td></tr>
+<tr><td class="h">Cost</td><td>Ports would fall mostly on the Foundation and slow core development</td><td>Finished code donated; Foundation maintains it, with contributions from authorized developers. No funding plan stated</td></tr>
+<tr><td class="h">Open-source licensing (the stated deal breaker)</td><td>Ports would need restricted terms and development under NDA</td><td class="flag">Template source under MIT except otherwise-licensed parts [1]; source access restricted under NDA [2]</td></tr>
+</table></div>
+
+<div class="f" id="table3"><h3>Table 3. Three open engines, three console arrangements</h3><p class="s">As described in each project's own pages.</p>
+<table><colgroup><col style="width:170px"><col><col><col></colgroup>
+<tr><th>Question</th><th>Godot (planned)</th><th>Defold</th><th>MonoGame</th></tr>
+<tr><td class="h">Console code lives</td><td>With the Godot Foundation; not publicly downloadable [2]</td><td>Private repositories and console plugins [9]</td><td>Private repositories [12]</td></tr>
+<tr><td class="h">Fee for the console code</td><td>No software licensing fee for approved developers [2]</td><td>Free to approved developers [9][10]</td><td>No fee stated on the page read [12]</td></tr>
+<tr><td class="h">Who opens the door</td><td>Console maker's approval, plus NDA [2]</td><td>Console maker's approval [9]</td><td>Apply to the vendor program, then request access through it [12]</td></tr>
+<tr><td class="h">Usable today</td><td class="flag">Not through the Foundation; targeted 2027 [2]</td><td>Switch, PlayStation 4 and 5, Xbox [10]</td><td>Offered to authorized developers [12]</td></tr>
+</table></div>
+
+<div class="f" id="table4"><h3>Table 4. Why donate? Competing readings</h3><p class="s">None is established. They are not mutually exclusive.</p>
+<table><colgroup><col style="width:200px"><col><col></colgroup>
+<tr><th>Reading</th><th>What fits it</th><th>What cuts against it or would settle it</th></tr>
+<tr><td class="h">Keeping a giving-back pledge</td><td>W4 pledged in 2023 to donate what belongs in Godot [7]</td><td>The same post planned console ports as a paid subscription [7]</td></tr>
+<tr><td class="h">A shift from licenses to services</td><td>Standalone license sales ended; engineering services and paid early access remain [2]</td><td>No W4 revenue figures were found. A W4 account of its reasons would settle it</td></tr>
+<tr><td class="h">Maintenance cost too high for the revenue</td><td>Nothing in the sources read</td><td>Subscriber numbers and costs, neither of which was found</td></tr>
+</table></div>
+</body></html>

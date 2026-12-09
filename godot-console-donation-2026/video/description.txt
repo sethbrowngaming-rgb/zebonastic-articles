@@ -1,0 +1,20 @@
+TITLE
+Godot console ports are set to go free. Not yet.
+
+DESCRIPTION
+On December 4, 2026, the Godot Foundation announced that W4 Games had donated its console porting technology to it. The Foundation plans to offer the ports without software licensing fees to approved developers, targeting 2027.
+
+What that doesn't change if you release your own game:
+- You still need the console maker's approval
+- Source access is restricted under NDA
+- Development hardware may still cost money
+- Adapting your game to each platform is still on you
+
+Also worth knowing: W4 says it no longer offers standalone W4 Consoles licenses or subscriptions. Existing customers keep their support. Prices shown are W4's December 2023 announced prices.
+
+Full article with sources and claim ledger:
+[PASTE ARTICLE LINK HERE]
+
+Narration is a synthetic voice.
+
+#godot #gamedev #indiedev #indiegames #consoleport

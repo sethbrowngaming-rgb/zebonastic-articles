@@ -1,0 +1,144 @@
+<p class="kicker">ZEBONASTIC · EVIDENCE REVIEW · DECEMBER 8, 2026</p>
+<h1>Free to the Authorized: What W4's Console Donation Changes for Godot Developers</h1>
+<p class="dek">W4 Games has given its console porting technology to the Godot Foundation. The software licensing fee is set to go. Platform approval, confidentiality terms and the porting work are not.</p>
+
+<h2>1. Introduction</h2>
+<p>Godot costs nothing to download, but it ships with no official export to PlayStation 5, Xbox Series X|S or Nintendo Switch.<a href="#s5">[5]</a> On December 4, 2026, the Godot Foundation, the non-profit that supports the engine, announced that W4 Games had donated its commercial console porting technology to it. The Foundation says the gift will let it offer console porting tools free of charge to authorized developers.<a href="#s1">[1]</a></p>
+<p><span class="tag">OBSERVATION</span>A <em>Game Developer</em> headline says developers "can now" port without going through W4. The same report places the transition at an unnamed time in 2027.<a href="#s13">[13]</a></p>
+<p><strong>The question here:</strong> for a small team with a Godot game and no console arrangement, what does this change, and what stays where it was?</p>
+<p><span class="tag">INTERPRETATION</span>The short answer is that one cost is scheduled to disappear, the license for the port, and that ownership of the port has moved to a non-profit. For a team releasing its own game, approval, confidentiality, hardware and adaptation work remain around it. For a team that never bought a W4 license there is also an interval: the standalone license is no longer sold and the free version has not arrived.</p>
+
+<h2>2. Context</h2>
+<h3>Why console builds were not in the download</h3>
+<p>Console-specific code is held back from public repositories and shared with developers the platform holder has approved.<a href="#s2">[2]</a><a href="#s12">[12]</a> Version 4.4 of Godot's documentation says the only console the project officially supports is Steam Deck, through the ordinary Linux export templates, and gives three reasons for the rest: legal liability, disproportionate cost and open source licensing.<a href="#s5">[5]</a></p>
+<p>In September 2024 the Foundation set those reasons out and said it had no active plans for console ports. It could not accept the liability that approved middleware providers accept. The work would fall mostly on a funded staff of about ten and slow development of the engine. Ports would also have to be distributed under restricted terms and built under non-disclosure agreements (NDAs). Of the three, it wrote, "only the inability to license ports as open source is a deal breaker".<a href="#s4">[4]</a> It added that the position might change if ports could ever be shared as truly open software, with no NDA or paywall. The page carries a notice that some of its contents may be outdated.</p>
+<h3>The paid route, 2023 to 2026</h3>
+<p>W4 Games is a company with Godot founders and core maintainers involved<a href="#s15">[15]</a>, and it has described itself as not owning the engine.<a href="#s7">[7]</a> It announced an early access program for W4 Consoles in August 2023<a href="#s14">[14]</a> and published subscription prices that December.<a href="#s6">[6]</a> It was not the only option: the 2024 article already pointed developers to third-party vendors.<a href="#s4">[4]</a></p>
+<figure><img src="@@fig4@@" alt="Timeline: Defold removes its Switch tools fee in November 2022; W4 announces early access in August 2023 and prices in December 2023; the Godot Foundation says in September 2024 it has no console plans; Defold adds Xbox in October 2026; Xbox allows retail consoles as devkits on December 2; the donation is announced December 4; rollout targeted for 2027."><figcaption>Figure 1. Dated statements that frame the donation.</figcaption></figure>
+
+<h2>3. Evidence</h2>
+<h3>What was handed over</h3>
+<p><span class="tag">OBSERVATION</span>W4 transferred ownership of the technology, including source code, tooling and infrastructure.<a href="#s1">[1]</a> Both organizations describe millions of dollars of investment.<a href="#s1">[1]</a><a href="#s2">[2]</a> The Foundation says the middleware has already helped bring dozens of Godot games to consoles; I did not find a list against which to check that figure.<a href="#s1">[1]</a></p>
+<p>The Foundation will maintain and improve the export templates and says their source will be provided free under the MIT license, except for elements under other licenses.<a href="#s1">[1]</a> W4's page adds the conditions of access: developers must be approved by the relevant console manufacturer, source access is restricted under NDA, and the ports will not be publicly downloadable the way Godot is.<a href="#s2">[2]</a></p>
+<figure><img src="@@fig1@@" alt="Six layers between a Godot project and a console release. Platform approval, confidentiality terms and release checks remain; development hardware is not covered; adapting the game is still the developer's job. Only the console port itself changes."><figcaption>Figure 2. For a self-publishing team, the donation changes one layer of six. The six-layer split is the author's way of organizing the sources.</figcaption></figure>
+
+<h3>What "free" covers</h3>
+<p><span class="tag">OBSERVATION</span>The promise on W4's page is no software licensing fees for approved developers. Other costs, such as development hardware, may still apply.<a href="#s2">[2]</a> Godot's console page says that with a ready-made engine port, adapting your game to each platform is still your responsibility, though the workload is much smaller.<a href="#s3">[3]</a></p>
+<p>These conditions apply to using a port yourself. Godot's console page also lists companies that offer porting, some of them with publishing, which is a different arrangement: a publishing partner can carry parts of this that a self-publishing team carries alone.<a href="#s3">[3]</a> Their terms were not examined here.</p>
+<p>On Xbox, a separate change two days before the donation let ID@Xbox members use a retail console as a devkit and removed the up-front concept approval step. Identity, legal, safety and certification checks remain.<a href="#s8">[8]</a> That change is Microsoft's, not part of the donation, and says nothing about PlayStation or Nintendo. (An <a href="https://sethbrowngaming-rgb.github.io/zebonastic-articles/xbox-dev-overhaul-2026/xbox-dev-overhaul.html">earlier Zebonastic piece</a> covers it.)</p>
+
+<h3>The fee that goes away</h3>
+<figure><img src="@@fig2@@" alt="Bar chart of W4 Consoles yearly prices announced December 2023. Starter, up to eight people: 800 dollars for one platform, 1,500 for two, 2,000 for three. Pro, up to twenty: 4,000, 7,500 and 10,000 dollars. From 2027 the Foundation plans no licensing fee for approved developers."><figcaption>Figure 3. Announced subscription prices.<a href="#s6">[6]</a></figcaption></figure>
+<p><span class="tag">OBSERVATION</span>On the announced prices, a team of up to eight would pay $800 a year for one platform and $2,000 a year for three. A team of up to 20 would pay between $4,000 and $10,000.<a href="#s6">[6]</a> A third-party engine comparison reported reading an $800 starting price on W4's site on November 20, 2026.<a href="#s16">[16]</a></p>
+
+<h3>The interval</h3>
+<p><span class="tag">OBSERVATION</span>W4 says it no longer offers standalone W4 Consoles licenses or subscriptions. Existing customers keep receiving support under their agreements. Authorized developers can ask for earlier access to the ports through a W4 professional services agreement, for which the page gives no price. General availability through the Foundation is targeted for 2027, subject to platform approvals.<a href="#s2">[2]</a></p>
+<figure><img src="@@fig3@@" alt="Routes for a team without a W4 license. A new W4 subscription is closed. The Foundation's free ports are not yet available. A paid W4 services agreement is open, porting companies are listed on Godot's site, and writing your own port is possible."><figcaption>Figure 4. What a newcomer can pursue before the free ports arrive.</figcaption></figure>
+<p><span class="tag">INTERPRETATION</span>A team that already subscribes may notice little in the short run. A team that does not can no longer buy a license at a published price, and does not yet have the replacement. How long that lasts depends on a date that has not been set.</p>
+
+<h3>Where the official pages differ</h3>
+<figure><img src="@@table1@@" alt="Table comparing three pages. The Foundation names PS5 and Xbox Series X and S, with Switch in progress; W4 says the donation also includes Switch 2. The Foundation cites five years of work, W4 more than three. Godot's console page still says W4 offers middleware ports while W4 says it no longer sells licenses."><figcaption>Table 1.<a href="#s1">[1]</a><a href="#s2">[2]</a><a href="#s3">[3]</a></figcaption></figure>
+<p>For a developer, the platform lists are probably the difference that matters most. W4 says the donated code covers four platforms, Switch 2 among them. The announcement says the Foundation will be able to support two in the near future, says a third is being worked on and does not mention the fourth.<a href="#s1">[1]</a><a href="#s2">[2]</a> One explanation is that donating code and being cleared to distribute it are separate steps, since availability is subject to platform approvals. The sources do not say that this is why the lists differ.</p>
+<p>The Godot console page, in the copy retrieved on December 8, still said W4 offers official middleware ports.<a href="#s3">[3]</a> It may not have been updated yet. It could also be referring to existing agreements or service work. Anyone planning around it should ask first.</p>
+
+<h3>The 2024 barriers, revisited</h3>
+<figure><img src="@@table2@@" alt="Table of three barriers named in 2024. Legal liability: neither December page says who carries it. Cost: code is donated and the Foundation maintains it, with no funding plan stated. Open-source licensing: template source is under MIT with exceptions, but source access is restricted under NDA."><figcaption>Table 2.<a href="#s1">[1]</a><a href="#s2">[2]</a><a href="#s4">[4]</a></figcaption></figure>
+<p><span class="tag">OBSERVATION</span>The December pages, as retrieved, do not take up the 2024 barriers by name or say how liability is handled.<a href="#s1">[1]</a><a href="#s2">[2]</a></p>
+<p><span class="tag">INTERPRETATION</span>The cost barrier looks smaller, since the ports arrive already written, though they still have to be maintained. The licensing barrier is harder to read. The announcement describes MIT-licensed template source with exceptions, while W4's page places source access behind platform approval and an NDA, and describes contributions as coming from authorized developers and companies.<a href="#s1">[1]</a><a href="#s2">[2]</a> Work behind closed doors, which the 2024 article treated as part of the problem, appears set to continue. The Foundation may have found a license structure it considers open enough, or it may have changed what it is willing to accept. The available sources document the change but do not establish the reason.</p>
+
+<h2>4. Case studies</h2>
+<h3>4.1 W4 Consoles: the port as a subscription</h3>
+<p><strong>Verified mechanics.</strong> A yearly subscription per team, tiered by team size and rising with the number of platforms.<a href="#s6">[6]</a> New standalone subscriptions are no longer offered.<a href="#s2">[2]</a></p>
+<p><strong>Developer statements.</strong> In an early post W4 argued for a yearly subscription as the way to sell console ports, and pledged that work belonging in Godot would be donated to the project.<a href="#s7">[7]</a></p>
+<p><strong>Design analysis.</strong> <span class="tag">INTERPRETATION</span>A subscription ties income to the continuing job of keeping ports current with both the engine and the consoles.</p>
+<p><strong>Limitations.</strong> I found no subscriber numbers or revenue, and announced prices may differ from what customers paid.</p>
+<p><strong>Counterargument.</strong> A paid license came from a company that had a commercial reason to answer for the port. The Foundation wrote in 2024 that it does not offer commercial support for its projects.<a href="#s4">[4]</a> W4 remains the recommended partner for paid engineering help.<a href="#s1">[1]</a></p>
+
+<h3>4.2 Defold: a foundation that already does this</h3>
+<p><strong>Verified mechanics.</strong> The Defold Foundation gives console-capable builds to developers the console maker has approved. Proprietary parts sit in private repositories and plugins, and a console build needs the plugin and an authorization token.<a href="#s9">[9]</a> The monthly fee for its Switch build tools was removed in November 2022.<a href="#s11">[11]</a> Xbox support arrived on October 12, 2026, free to approved developers, which gave Defold all three console families.<a href="#s10">[10]</a></p>
+<p><strong>Developer statements.</strong> Defold's Björn Ritzl wrote in 2023 that access is "given for free to anyone approved by the console manufacturer".<a href="#s9">[9]</a></p>
+<p><strong>Design analysis.</strong> <span class="tag">INTERPRETATION</span>Defold shows an arrangement in which the public engine stays open and the platform code sits behind the console maker's gate at no charge. Godot's plan appears to resemble it.</p>
+<p><strong>Limitations.</strong> The 2023 post does not discuss funding or liability. A different engine with a different community does not predict how Godot's program will run.</p>
+<p><strong>Counterargument.</strong> Timelines can move. The 2023 post expected Defold's Xbox support during the following year; it was announced in October 2026.<a href="#s9">[9]</a><a href="#s10">[10]</a> The sources I read do not say why.</p>
+
+<h3>4.3 MonoGame: the private repository</h3>
+<p><strong>Verified mechanics.</strong> The public repository is free to use. Console code is available only to authorized console developers, in private repositories.<a href="#s12">[12]</a></p>
+<p><strong>Developer statements.</strong> MonoGame's documentation tells developers to apply to the platform's developer program and request access through it, and says the MonoGame Foundation cannot grant that access directly.<a href="#s12">[12]</a></p>
+<p><strong>Design analysis.</strong> <span class="tag">INTERPRETATION</span>The door is controlled by the platform holder, not the open source project. An open framework and closed console code can sit side by side.</p>
+<p><strong>Limitations.</strong> The page read gives no fees, funding or support terms.</p>
+<p><strong>Counterargument.</strong> MonoGame is a code framework rather than an editor-centered engine, so the porting job for its users may differ from a Godot team's.</p>
+<figure><img src="@@table3@@" alt="Table comparing console arrangements. Godot's planned ports are held by the Foundation with no licensing fee, behind approval and an NDA, targeted 2027. Defold uses private repositories, free to approved developers, usable today. MonoGame uses private repositories accessed through the vendor program."><figcaption>Table 3.<a href="#s2">[2]</a><a href="#s9">[9]</a><a href="#s10">[10]</a><a href="#s12">[12]</a></figcaption></figure>
+
+<h2>5. Counterarguments and alternative interpretations</h2>
+<h3>The strongest opposing view: this is a large change</h3>
+<p>A reader could fairly say that "one layer of six" undersells it. A recurring bill of $800 to $2,000 a year, for a team of up to eight, is scheduled to disappear.<a href="#s6">[6]</a><a href="#s2">[2]</a> The port has moved from a company to the non-profit that supports the engine, and authorized developers are meant to be able to contribute to it.<a href="#s2">[2]</a> For a solo developer whose budget is counted in hundreds of dollars, the license may have been the line that ended the discussion. Six layers are not six equal costs, and I have no data to weight them.</p>
+<h3>The other opposing view: for now it is harder</h3>
+<p>A newcomer can no longer buy the subscription. Until the free ports arrive, the choices include a services agreement at an unpublished price, a porting or publishing partner, or building a port.<a href="#s2">[2]</a><a href="#s3">[3]</a><a href="#s5">[5]</a> If the 2027 target slips, the interval grows.</p>
+<h3>Where this article's argument is weak</h3>
+<ul>
+<li>I cannot size the costs that remain. Without hardware prices, porting quotes or certification budgets, "the license was only one cost" does not say how large a share it was.</li>
+<li>I read "no standalone licenses" as closing the self-serve route to newcomers. W4 may arrange access in ways its page does not describe.</li>
+<li>A subscription may have included support that the free version will not. I did not read W4's former terms.</li>
+</ul>
+<h3>Why donate?</h3>
+<p>The available sources document the donation but do not establish W4's reason.</p>
+<figure><img src="@@table4@@" alt="Table of competing readings for why W4 donated: keeping a pledge to give back, shifting from licenses to services, or maintenance cost outweighing revenue. None is established."><figcaption>Table 4.<a href="#s2">[2]</a><a href="#s7">[7]</a></figcaption></figure>
+<h3>Unresolved questions</h3>
+<ul>
+<li>Who will be listed as the middleware provider on each platform holder's portal, and who carries liability?</li>
+<li>When does each platform open, and when does Switch 2 appear on the Foundation's list?</li>
+<li>How will maintenance be funded?</li>
+<li>How soon after a new Godot release will the console templates follow?</li>
+<li>What does authorization require in practice from a solo developer?</li>
+</ul>
+
+<h2>6. Limitations</h2>
+<ul>
+<li>The free program is a plan. Nothing has yet shipped through it under the Foundation.</li>
+<li>Pages were read through a retrieval tool that returns summaries and excerpts, often of stored copies, so wording and page status should be rechecked at the source. They can change at any time.</li>
+<li>No platform-holder agreement, PlayStation or Nintendo developer terms, or porting quote was read.</li>
+<li>No developer was interviewed and no port was tested.</li>
+<li>Porting and publishing partners' fees and revenue shares were not examined.</li>
+<li>W4 and the Foundation are interested parties. Their figures for years, spending and shipped games were not independently checked.</li>
+<li>The prices are those announced in December 2023.</li>
+</ul>
+
+<h2>7. Conclusion</h2>
+<h3>What we know</h3>
+<ul>
+<li>W4 has donated its console porting technology to the Godot Foundation.<a href="#s1">[1]</a></li>
+<li>The Foundation plans to offer it without software licensing fees to approved developers, with general availability targeted for 2027.<a href="#s2">[2]</a></li>
+<li>Platform approval and confidentiality terms still apply, and W4 no longer offers standalone console licenses.<a href="#s2">[2]</a></li>
+</ul>
+<h3>What we think</h3>
+<ul>
+<li>The donation is set to lower the entry cost of a self-published Godot console release while leaving the platform holders' gate where it was.</li>
+<li>The wait for the free ports is the practical issue for anyone who did not already hold a license.</li>
+</ul>
+<h3>What we don't know</h3>
+<ul>
+<li>The release date, the order of platforms, the funding, the liability arrangement and the reason for the gift.</li>
+<li>How much of a typical small team's porting budget the license represented.</li>
+</ul>
+<p><span class="tag">OPINION</span>With a Godot game and console ambitions today, I would decide first whether to self-publish; if so, begin the platform holder's application, which the free ports will require; write to consoles@godotengine.org, the address W4's page gives for questions<a href="#s2">[2]</a>; and avoid a launch date that depends on when the free ports arrive.</p>
+
+<h2>8. Sources</h2>
+<p class="srcnote">Tier 1: primary statements and documentation. Tier 2: industry journalism. Tier 3: third-party material, used only with attribution. Retrieved December 8, 2026; some retrievals were stored copies from earlier dates.</p>
+<ol class="sources">
+<li id="s1">Tier 1. Godot Foundation, "Godot Foundation Receives donation of console porting technology from W4 Games", December 4, 2026. <a href="https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/">godotengine.org</a></li>
+<li id="s2">Tier 1. W4 Games, W4 Consoles page. <a href="https://www.w4games.com/consoles">w4games.com/consoles</a></li>
+<li id="s3">Tier 1. Godot Engine, Console Support page. <a href="https://godotengine.org/consoles/">godotengine.org/consoles</a></li>
+<li id="s4">Tier 1. Godot Foundation, "About Official Console Ports", September 3, 2024. <a href="https://godotengine.org/article/about-official-console-ports/">godotengine.org</a></li>
+<li id="s5">Tier 1. Godot documentation (version 4.4), "Console support in Godot". <a href="https://docs.godotengine.org/en/4.4/tutorials/platform/consoles.html">docs.godotengine.org</a></li>
+<li id="s6">Tier 1. W4 Games, "W4 Games Announces Pricing Model for Console Ports", December 11, 2023. <a href="https://www.w4games.com/blog/w4-games-news-2/w4-games-announces-pricing-model-for-console-ports-20">w4games.com</a></li>
+<li id="s7">Tier 1. W4 Games, "Godot support for consoles is coming, brought to you by W4 Games", 2023. <a href="https://www.w4games.com/blog/w4-games-news-2/godot-support-for-consoles-is-coming-brought-to-you-by-w4-games-7">w4games.com</a></li>
+<li id="s8">Tier 1. Xbox Wire, "Making It Easier to Build and Ship Games on XBOX", December 2, 2026. <a href="https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/">news.xbox.com</a></li>
+<li id="s9">Tier 1. Björn Ritzl, "How does Defold provide console support?", October 1, 2023. <a href="https://defold.com/2023/10/01/How-Defold-works-with-consoles/">defold.com</a></li>
+<li id="s10">Tier 1. Defold Foundation, "Defold adds support for Microsoft Xbox", October 12, 2026. <a href="https://defold.com/2026/10/12/Defold-adds-support-for-Microsoft-Xbox/">defold.com</a></li>
+<li id="s11">Tier 1. Defold Foundation, "Nintendo Switch access is now free!", November 7, 2022. <a href="https://defold.com/2022/11/07/Nintendo-Switch-access-is-now-free/">defold.com</a></li>
+<li id="s12">Tier 1. MonoGame documentation, "Console Access". <a href="https://docs.monogame.net/articles/console_access.html">docs.monogame.net</a></li>
+<li id="s13">Tier 2. Imran Khan, "Developers using Godot Engine can now port to console without going through W4 Games", <em>Game Developer</em>, December 4, 2026. <a href="https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4">gamedeveloper.com</a></li>
+<li id="s14">Tier 1. W4 Games, "W4 Games Unveils W4 Consoles", August 6, 2023. <a href="https://www.w4games.com/blog/w4-games-news-2/w4-games-unveils-w4-consoles-a-practical-console-porting-solution-for-godot-game-developers-14">w4games.com</a></li>
+<li id="s15">Tier 1. W4 Games, company home page. <a href="https://www.w4games.com/">w4games.com</a></li>
+<li id="s16">Tier 3. Voyager, "Godot vs Unity (2026): Which Engine to Choose". <a href="https://voyager.so/blog/godot-vs-unity">voyager.so</a></li>
+</ol>

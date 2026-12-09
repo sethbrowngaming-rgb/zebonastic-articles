@@ -10,6 +10,7 @@ Each folder holds the article page, its charts and tables (`images/`), a 9:16 sh
 
 | Date | Article | Folder |
 |---|---|---|
+| 2026-12-08 | [Free to the Authorized: What W4's Console Donation Changes for Godot Developers](https://sethbrowngaming-rgb.github.io/zebonastic-articles/godot-console-donation-2026/godot-console-donation.html) | [godot-console-donation-2026](godot-console-donation-2026/) |
 | 2026-12-07 | [Already Public, Newly Public: What Google Play's Trader Declaration Changes for Solo Developers](https://sethbrowngaming-rgb.github.io/zebonastic-articles/google-play-trader-address-2026/google-play-trader-address.html) | [google-play-trader-address-2026](google-play-trader-address-2026/) |
 | Dec 5, 2026 | [Two Numbers for One GPU](https://sethbrowngaming-rgb.github.io/zebonastic-articles/steam-survey-two-numbers-2026/steam-survey-two-numbers.html) | [`steam-survey-two-numbers-2026`](steam-survey-two-numbers-2026) |
 | Dec 3, 2026 | [The Removed Gate](https://sethbrowngaming-rgb.github.io/zebonastic-articles/xbox-dev-overhaul-2026/xbox-dev-overhaul.html) | [`xbox-dev-overhaul-2026`](xbox-dev-overhaul-2026) |
