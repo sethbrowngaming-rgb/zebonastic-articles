@@ -1,0 +1,180 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Pop;src:url(/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf);font-weight:700}
+@font-face{font-family:Pop;src:url(/usr/share/fonts/truetype/google-fonts/Poppins-Regular.ttf);font-weight:400}
+@font-face{font-family:Mono;src:url(/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf);font-weight:700}
+@font-face{font-family:Mono;src:url(/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf);font-weight:400}
+:root{--bg:#faf9f5;--ink:#2b281d;--dark:#3d3929;--mute:#6b6652;--grid:#e3dfd3;--track:#ebe7dc;--acc:#c4623f;--blue:#2f6fb8}
+*{box-sizing:border-box;margin:0}
+body{background:#fff;padding:20px;font:400 19px/1.4 Pop,sans-serif;color:var(--ink)}
+.fig{width:760px;background:var(--bg);border:4px solid var(--dark);padding:26px 28px 22px;margin-bottom:30px}
+.h{font:700 25px/1.2 Pop;margin-bottom:4px}
+.sub{font:400 17px/1.35 Pop;color:var(--mute);margin-bottom:18px}
+.note{font:400 14px/1.4 Mono;color:var(--mute);margin-top:16px;border-top:2px solid var(--dark);padding-top:10px}
+.lab{font:700 13px/1 Mono;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+/* vertical timeline */
+.vt{position:relative;margin-top:4px}
+.vr{display:grid;grid-template-columns:150px 30px 1fr;align-items:start;position:relative;padding-bottom:13px}
+.vr .dt{font:700 14px/1.25 Mono;letter-spacing:.03em;padding-top:3px}
+.vr .mk{width:18px;height:18px;border-radius:50%;background:#3d3929;border:3px solid #3d3929;margin:2px 0 0 3px;position:relative;z-index:1}
+.vr:not(.last)::before{content:"";position:absolute;left:161px;top:8px;bottom:-8px;width:4px;background:#3d3929}
+.vr.fut .mk{background:#faf9f5}
+.vr.fut .tx,.vr.fut .dt{color:#6b6652}
+.vr .tx{font:400 17px/1.35 Pop}.vr .tx b{font-weight:700}
+.vr.hi .tx{background:#f3ddd3;padding:2px 8px;margin-left:-8px;border-radius:4px}
+/* gap bars */
+.row{display:grid;grid-template-columns:210px 1fr;align-items:center;gap:12px;margin:9px 0}
+.rl{font:400 17px/1.25 Pop}
+.bar{position:relative;height:34px}
+.bar .tr{position:absolute;inset:0;background:var(--track);border-radius:4px}
+.bar .f{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0}
+.bar .v{position:absolute;top:50%;transform:translateY(-50%);font:700 18px/1 Pop;color:var(--ink);white-space:nowrap}
+.axis{display:grid;grid-template-columns:210px 1fr;gap:12px;font:400 13px Mono;color:var(--mute);margin-top:4px}
+.axis .ticks{position:relative;height:16px}.axis .ticks span{position:absolute;transform:translateX(-50%)}
+.ref{position:absolute;top:-6px;bottom:-6px;border-left:3px dashed var(--dark)}
+/* gantt */
+.gw{display:grid;grid-template-columns:150px 1fr;gap:14px}
+.gr{position:relative;height:92px;border-bottom:2px solid var(--grid)}
+.gn{font:700 17px/1.2 Pop;padding-top:12px}.gn span{display:block;font:400 13px/1.3 Mono;color:var(--mute);margin-top:4px}
+.gb{position:absolute;top:14px;height:26px;border-radius:4px}
+.gt{position:absolute;top:48px;font:400 14px/1.25 Pop;white-space:nowrap}
+.gm{position:absolute;top:9px;width:4px;height:36px;background:var(--dark)}
+.gx{position:absolute;top:8px;font:700 30px/1 Pop;color:var(--dark);transform:translateX(-50%)}
+.gridl{position:absolute;top:0;bottom:0;border-left:1px solid var(--grid)}
+.gax{position:relative;height:20px;font:400 13px Mono;color:var(--mute)}.gax span{position:absolute;transform:translateX(-50%);top:4px}
+.hatch{background:repeating-linear-gradient(45deg,#2f6fb8 0 6px,#bcd0ea 6px 12px)}
+.dash{position:absolute;top:26px;height:0;border-top:4px dashed #2f6fb8}
+/* tables */
+table{border-collapse:collapse;width:100%;font:400 15.5px/1.36 Pop}
+th{font:700 13px/1.2 Mono;letter-spacing:.05em;text-transform:uppercase;text-align:left;background:var(--dark);color:var(--bg);padding:10px 11px}
+td{padding:10px 11px;vertical-align:top;border-bottom:2px solid var(--grid)}
+td:first-child{font-weight:700}
+tr:last-child td{border-bottom:none}
+td.nd{color:#8a3a1f}
+.k3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.k3 .c{border:3px solid var(--dark);background:#fff;padding:14px}
+.k3 .c h3{font:700 15px/1.2 Mono;letter-spacing:.06em;padding:7px 9px;margin:-14px -14px 12px;color:var(--bg)}
+.k3 ul{padding-left:18px;font:400 15.5px/1.38 Pop}.k3 li{margin-bottom:9px}
+</style></head><body>
+
+<!-- FIG 1: timeline -->
+<div class="fig" id="fig1">
+ <div class="h">From a seed round to the next Halo</div>
+ <div class="sub">Methodical existed for about four years before Activision named it lead developer.</div>
+ <div class="vt">
+  <div class="vr"><div class="dt">NOV 16, 2022</div><div class="mk" style="background:#2f6fb8;border-color:#2f6fb8"></div><div class="tx"><b>Methodical</b> announces a $15M seed round to build an original multiplayer action-adventure game. The team is nine people.</div></div>
+  <div class="vr"><div class="dt">OCT 2024</div><div class="mk"></div><div class="tx">343 Industries is renamed Halo Studios</div></div>
+  <div class="vr"><div class="dt">JUL 28, 2026</div><div class="mk"></div><div class="tx">Halo: Campaign Evolved, a remake of the first game's campaign, launches on PS5, Xbox Series X|S and PC</div></div>
+  <div class="vr"><div class="dt">SEP 22, 2026</div><div class="mk"></div><div class="tx"><b>Xbox memo:</b> 268 roles cut across several units. Activision will make the next Halo with "a new, purpose-built team". A small Halo Studios team keeps supporting current games.</div></div>
+  <div class="vr hi"><div class="dt">DEC 3, 2026</div><div class="mk" style="background:#c4623f;border-color:#c4623f"></div><div class="tx"><b>Activision</b> names Methodical, "its newest studio", to lead the next Halo</div></div>
+  <div class="vr fut"><div class="dt">DEC 2026</div><div class="mk"></div><div class="tx">Halofest. Variety reports that no news on the project is planned there.</div></div>
+  <div class="vr fut last"><div class="dt">NEXT HALO</div><div class="mk"></div><div class="tx">No title, platforms, engine or release window announced</div></div>
+ </div>
+ <div class="note">Hollow markers: not yet happened, or not announced. Sources: GamesBeat and Lightspeed (2022); Xbox Wire (Sep 22, 2026); Activision (Dec 3, 2026); GodisaGeek; Variety via Digg.</div>
+</div>
+
+<!-- FIG 2: release gaps -->
+<div class="fig" id="fig2">
+ <div class="h">Years between Halo releases</div>
+ <div class="sub">Numbered games plus Infinite. The current gap has reached five years and is still open. Two earlier gaps were longer. Dashed line: the longest so far.</div>
+ <div id="gaps"></div>
+ <div class="axis"><div></div><div class="ticks" id="gapax"></div></div>
+ <div class="note">Gap in years = days between release dates ÷ 365.25. Halo: Reach (Sep 2010) came out within the Halo 3 to Halo 4 gap. Halo: Campaign Evolved (Jul 2026) is a remake and is not counted. Measured to Dec 10, 2026. Source: release dates as listed on Wikipedia's Halo franchise page.</div>
+</div>
+
+<!-- FIG 3: studio timelines -->
+<div class="fig" id="fig3">
+ <div class="h">Four new studios and their first games</div>
+ <div class="sub">From founding to first release, or to closure.</div>
+ <div class="gw">
+  <div>
+   <div class="gn" style="height:92px">343 Industries<span>Microsoft, 2007</span></div>
+   <div class="gn" style="height:92px">Respawn<span>independent, EA deal, 2010</span></div>
+   <div class="gn" style="height:92px">The Initiative<span>Xbox, 2018</span></div>
+   <div class="gn" style="height:92px">Methodical<span>independent, 2021 or 2022</span></div>
+  </div>
+  <div style="position:relative" id="gantt"></div>
+ </div>
+ <div class="note">Start dates for 343 and The Initiative are known to the year only. Methodical's founding year is reported as 2021 and as 2022 (hatched). Sources: Wikipedia (Halo Studios, Halo 4); EA press release (2010); GameSpot; Windows Central; PC Gamer; GamesBeat; Lightspeed.</div>
+</div>
+
+<!-- TABLE 1 -->
+<div class="fig" id="table1">
+ <div class="h">What was said, what was reported, what is missing</div>
+ <div class="sub">As of December 10, 2026.</div>
+ <table>
+  <tr><th style="width:118px">Question</th><th style="width:205px">Activision, Xbox or Methodical</th><th style="width:220px">Reported by others</th><th>Not disclosed</th></tr>
+  <tr><td>The deal</td><td>"Newest studio"; Methodical: "Now part of Activision"</td><td>Called an acquisition by Gematsu, Game Developer, PC Gamer</td><td class="nd">Price and terms</td></tr>
+  <tr><td>Founded</td><td>Not stated</td><td>2021 (PC Gamer, GamesRadar) or 2022 (Lightspeed, Digital Trends)</td><td class="nd">Which is right</td></tr>
+  <tr><td>Size</td><td>Not stated</td><td>Nine people at the Nov 2022 seed round (GamesBeat)</td><td class="nd">Headcount today</td></tr>
+  <tr><td>First project</td><td>Not mentioned</td><td>Never released (PC Gamer); no game shipped (Variety via Digg)</td><td class="nd">Whether it was cancelled, and why</td></tr>
+  <tr><td>Stage</td><td>Will share more "when the time is right"</td><td>"Very early stages" (Variety, unnamed sources)</td><td class="nd">Release window</td></tr>
+  <tr><td>The game</td><td>"The next Halo game"</td><td>Engine guesses only</td><td class="nd">Title, platforms, engine</td></tr>
+  <tr><td>Halo Studios</td><td>A small team supports current games (Sep memo)</td><td>No changes planned "at this time" (Variety via Digg)</td><td class="nd">Long-term role</td></tr>
+ </table>
+ <div class="note">Sources: Activision blog; methodical.com; Xbox Wire; GamesBeat; Lightspeed; PC Gamer; GamesRadar; Gematsu; Game Developer; Digital Trends; Variety as summarized by Digg.</div>
+</div>
+
+<!-- TABLE 2 -->
+<div class="fig" id="table2">
+ <div class="h">Why an existing studio? Four readings</div>
+ <div class="sub">Activision has not said why it chose an existing studio. None of these is confirmed, and they can all be true at once.</div>
+ <table>
+  <tr><th style="width:170px">Reading</th><th>What fits it</th><th style="width:240px">What is missing or against</th></tr>
+  <tr><td>Veteran leaders with Activision history</td><td>Gigliotti worked on Call of Duty at Infinity Ward; Activision lists experience across seven series</td><td>Activision praises the team but does not explain why it chose an existing studio</td></tr>
+  <tr><td>A core to build around</td><td>Nine people in 2022, against more than 350 who worked on Halo 4</td><td>Current size and hiring plans are not public; the studio may already be larger</td></tr>
+  <tr><td>An exit for a stalled project</td><td>The game Methodical raised money for in 2022 never appeared</td><td>No source covers its finances or why the project stopped. Speculation</td></tr>
+  <tr><td>The plan changed after September</td><td>The September memo said "new" team; the December answer is a studio from 2021 or 2022</td><td>In September, Kostich said a team was already being assembled. That fits a deal already under way</td></tr>
+ </table>
+ <div class="note">Sources: Activision blog; Xbox Wire; Kostich to Game File via GamingBolt; GamesBeat; Wikipedia (Halo 4); PC Gamer; Digital Trends.</div>
+</div>
+
+<!-- TABLE 3 -->
+<div class="fig" id="table3">
+ <div class="h">What we know, what we think, what we don't know</div>
+ <div class="sub" style="margin-bottom:14px">As of December 10, 2026.</div>
+ <div class="k3">
+  <div class="c"><h3 style="background:#3d3929">WE KNOW</h3><ul>
+   <li>Methodical, a Raleigh studio, will lead the next Halo as a dedicated Activision studio</li>
+   <li>It raised a $15M seed round in 2022 with nine people</li>
+   <li>By every available account, it has not released a game</li>
+   <li>No title, platform, engine or date has been announced</li></ul></div>
+  <div class="c"><h3 style="background:#c4623f">WE THINK</h3><ul>
+   <li>The record on Methodical is about its people more than its products</li>
+   <li>The 2022 team was a core, not a Halo-sized production team</li>
+   <li>In three comparable cases, new studios took about 4 to 5 years to ship, or never shipped</li></ul></div>
+  <div class="c"><h3 style="background:#2f6fb8">WE DON'T KNOW</h3><ul>
+   <li>How big Methodical is now</li>
+   <li>What happened to its first game</li>
+   <li>Why Activision chose it</li>
+   <li>When the next Halo will ship</li></ul></div>
+ </div>
+</div>
+
+<script>
+// ---- gap bars
+const gaps=[["Halo: CE → Halo 2",2.98],["Halo 2 → Halo 3",2.87],["Halo 3 → Halo 4",5.12],["Halo 4 → Halo 5",2.97],["Halo 5 → Infinite",6.12],["Infinite → next (open)",5.01,1]];
+const MAX=8;const g=document.getElementById('gaps');
+for(const [l,v,open] of gaps){const r=document.createElement('div');r.className='row';const p=v/MAX*100;
+ r.innerHTML=`<div class="rl" style="${open?'font-weight:700':''}">${l}</div><div class="bar"><div class="tr"></div>`+
+ (open?`<div class="f hatch" style="width:${p}%;border-radius:0"></div><div class="v" style="left:calc(${p}% + 8px)">${v.toFixed(1)}+</div>`
+      :`<div class="f" style="width:${p}%;background:#3d3929"></div><div class="v" style="left:calc(${p}% + 8px)">${v.toFixed(1)}</div>`)+
+ (l.startsWith('Halo 5')?'':'')+`</div>`;g.appendChild(r);}
+const ax=document.getElementById('gapax');for(let y=0;y<=MAX;y++){ax.innerHTML+=`<span style="left:${y/MAX*100}%">${y}</span>`}
+// reference line at longest previous gap
+const bars=[...document.querySelectorAll('#gaps .bar')];const last=bars[bars.length-1];
+const ref=document.createElement('div');ref.className='ref';ref.style.left=(6.12/MAX*100)+'%';last.appendChild(ref);
+
+// ---- gantt
+const Y0=2006,Y1=2028;const X=y=>((y-Y0)/(Y1-Y0)*100)+'%';
+const gt=document.getElementById('gantt');
+let grid='';for(let y=2008;y<=2028;y+=4){grid+=`<div class="gridl" style="left:${X(y)}"></div>`}
+const rows=[
+ `<div class="gb" style="left:${X(2007.5)};width:calc(${X(2012.85)} - ${X(2007.5)});background:#3d3929"></div><div class="gm" style="left:${X(2012.85)}"></div><div class="gt" style="left:${X(2007.5)}"><b>≈5 years</b> to Halo 4 (Nov 2012)</div>`,
+ `<div class="gb" style="left:${X(2010.28)};width:calc(${X(2014.19)} - ${X(2010.28)});background:#3d3929"></div><div class="gm" style="left:${X(2014.19)}"></div><div class="gt" style="left:${X(2010.28)}"><b>Under 4 years</b> to Titanfall (Mar 2014)</div>`,
+ `<div class="gb" style="left:${X(2018.5)};width:calc(${X(2025.5)} - ${X(2018.5)});background:#c4623f"></div><div class="gx" style="left:calc(${X(2025.5)} + 14px);color:#c4623f">✕</div><div class="gt" style="right:0"><b>≈7 years</b>, closed Jul 2025, nothing released</div>`,
+ `<div class="gb hatch" style="left:${X(2021)};width:calc(${X(2022)} - ${X(2021)});border-radius:4px 0 0 4px"></div><div class="gb" style="left:${X(2022)};width:calc(${X(2026.93)} - ${X(2022)});background:#2f6fb8;border-radius:0"></div><div class="dash" style="left:${X(2026.93)};width:calc(${X(2028)} - ${X(2026.93)})"></div><div class="gm" style="left:${X(2026.93)};background:#c4623f"></div><div class="gt" style="right:0"><b>4 to 5 years</b> so far, no release; Halo job Dec 2026</div>`
+];
+gt.innerHTML=grid+rows.map(r=>`<div class="gr">${r}</div>`).join('')+`<div class="gax">${[2008,2012,2016,2020,2024,2028].map(y=>`<span style="left:${X(y)}">${y}</span>`).join('')}</div>`;
+</script>
+</body></html>
