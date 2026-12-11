@@ -10,6 +10,7 @@ Each folder holds the article page, its charts and tables (`images/`), a 9:16 sh
 
 | Date | Article | Folder |
 |---|---|---|
+| 2026-12-10 | [The Purpose-Built Team: What the Record Shows About Methodical Games and the Next Halo](https://sethbrowngaming-rgb.github.io/zebonastic-articles/methodical-halo-2026/methodical-halo.html) | [methodical-halo-2026](methodical-halo-2026/) |
 | 2026-12-09 | [Not Fully Effective: What the UK's Loot Box Study Found, and What Its 45% Can't Tell You](https://sethbrowngaming-rgb.github.io/zebonastic-articles/uk-loot-box-review-2026/uk-loot-box-review.html) | [uk-loot-box-review-2026](uk-loot-box-review-2026/) |
 | 2026-12-08 | [Free to the Authorized: What W4's Console Donation Changes for Godot Developers](https://sethbrowngaming-rgb.github.io/zebonastic-articles/godot-console-donation-2026/godot-console-donation.html) | [godot-console-donation-2026](godot-console-donation-2026/) |
 | 2026-12-07 | [Already Public, Newly Public: What Google Play's Trader Declaration Changes for Solo Developers](https://sethbrowngaming-rgb.github.io/zebonastic-articles/google-play-trader-address-2026/google-play-trader-address.html) | [google-play-trader-address-2026](google-play-trader-address-2026/) |
