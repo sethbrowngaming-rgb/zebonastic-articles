@@ -10,6 +10,7 @@ Each folder holds the article page, its charts and tables (`images/`), a 9:16 sh
 
 | Date | Article | Folder |
 |---|---|---|
+| 2026-12-13 | [Two Thresholds: What Unreal Engine’s December 10 License Changes, and What It Leaves Alone](https://sethbrowngaming-rgb.github.io/zebonastic-articles/unreal-eula-5-9-2026/unreal-eula-5-9.html) | [unreal-eula-5-9-2026](unreal-eula-5-9-2026/) |
 | 2026-12-10 | [The Purpose-Built Team: What the Record Shows About Methodical Games and the Next Halo](https://sethbrowngaming-rgb.github.io/zebonastic-articles/methodical-halo-2026/methodical-halo.html) | [methodical-halo-2026](methodical-halo-2026/) |
 | 2026-12-09 | [Not Fully Effective: What the UK's Loot Box Study Found, and What Its 45% Can't Tell You](https://sethbrowngaming-rgb.github.io/zebonastic-articles/uk-loot-box-review-2026/uk-loot-box-review.html) | [uk-loot-box-review-2026](uk-loot-box-review-2026/) |
 | 2026-12-08 | [Free to the Authorized: What W4's Console Donation Changes for Godot Developers](https://sethbrowngaming-rgb.github.io/zebonastic-articles/godot-console-donation-2026/godot-console-donation.html) | [godot-console-donation-2026](godot-console-donation-2026/) |
