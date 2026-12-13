@@ -1,0 +1,20 @@
+TITLE
+Unreal's new license says $10M. That isn't a royalty allowance.
+
+DESCRIPTION
+Unreal Engine 5.9 arrived on December 10, 2026 with a new license. What the text changes and what it doesn't:
+
+- Seat license threshold: up from $1M to $10M in company revenue over 12 months. Seats cover royalty-free work, so developers who only make games for the public never needed them
+- Royalty: still 5% after a product's first $1M in lifetime gross revenue
+- Revenue wording: sponsorships, brand integrations and player data are now named
+- "Ports": as written, substantially similar gameplay alone can qualify, which would share the original's $1M allowance. The license doesn't say how that applies to sequels
+- Engine source: can now be published to anyone with the license attached. Publishing your changes gives Epic a license to them
+
+Not legal advice. Read the license for your own case.
+
+Full article with sources and claim ledger:
+[PASTE ARTICLE LINK HERE]
+
+Narration is a synthetic voice.
+
+#unrealengine #gamedev #indiedev #ue5 #gamingnews
