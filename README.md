@@ -10,6 +10,7 @@ Each folder holds the article page, its charts and tables (`images/`), a 9:16 sh
 
 | Date | Article | Folder |
 |---|---|---|
+| 2026-12-15 | [Eight Tests, One Judge: What Nintendo’s New eShop Rules Can and Can’t Measure](https://sethbrowngaming-rgb.github.io/zebonastic-articles/nintendo-eshop-rules-2026/nintendo-eshop-rules.html) | [nintendo-eshop-rules-2026](nintendo-eshop-rules-2026/) |
 | 2026-12-14 | [Five Words in Twenty Notices: What Take-Two’s GTA VI Takedowns Say About a PC Release](https://sethbrowngaming-rgb.github.io/zebonastic-articles/gta6-takedown-notices-2026/gta6-takedown-notices.html) | [gta6-takedown-notices-2026](gta6-takedown-notices-2026/) |
 | 2026-12-13 | [Two Thresholds: What Unreal Engine’s December 10 License Changes, and What It Leaves Alone](https://sethbrowngaming-rgb.github.io/zebonastic-articles/unreal-eula-5-9-2026/unreal-eula-5-9.html) | [unreal-eula-5-9-2026](unreal-eula-5-9-2026/) |
 | 2026-12-10 | [The Purpose-Built Team: What the Record Shows About Methodical Games and the Next Halo](https://sethbrowngaming-rgb.github.io/zebonastic-articles/methodical-halo-2026/methodical-halo.html) | [methodical-halo-2026](methodical-halo-2026/) |
