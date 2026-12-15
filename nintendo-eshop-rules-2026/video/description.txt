@@ -1,0 +1,19 @@
+TITLE
+Nintendo's new eShop rules: 8 tests for low-effort games
+
+DESCRIPTION
+Nintendo has new guidelines against low-effort games on the Switch and Switch 2 eShop, reported to start January 6, 2027 (one outlet says January 7).
+
+- Eight tests, including copycats, broken builds, misleading store pages, mass-produced releases and games with no meaningful gameplay
+- A game can be hidden from search or removed, even if it already passed Nintendo's certification
+- A publisher can lose its developer account
+- What isn't known: how often reviewers will get it wrong, and whether there is an appeal
+
+The "31 games" figure in the video is an illustration at an assumed 1% error rate. It is not a measurement.
+
+Full article with sources and claim ledger:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/nintendo-eshop-rules-2026/nintendo-eshop-rules.html
+
+Narration is a synthetic voice.
+
+#Nintendo #NintendoSwitch2 #eShop #IndieDev #GameDev #Shorts
