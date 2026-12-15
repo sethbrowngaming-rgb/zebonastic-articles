@@ -1,0 +1,20 @@
+TITLE
+Five words in GTA VI's takedown notices. What they don't say.
+
+DESCRIPTION
+Take-Two filed GitHub DMCA notices over unofficial GTA VI PC ports in late November and early December 2026. Outlets read them as a PC confirmation. What GitHub's public archive actually shows (snapshot December 14, 2026):
+
+- The sentence: 20 of the 22 GTA VI notices use identical wording about a PC version built "prior to Take-Two's commercial release"
+- What it names: no platform, no date, no price. Take-Two's November 9 lineup and Rockstar's platform page list PS5 and Xbox Series X|S only
+- A fair reading: the sentence presumes a further release, most plausibly PC. That is an inference, not an announcement
+- The counts: 11 notices on December 1 reached about 7,900 repositories, because GitHub processes each notice against the whole fork network. Repositories, not separate projects
+- One of the eleven was a fan remake of an arcade minigame, not a PC port
+
+Not legal advice.
+
+Full article with sources and claim ledger:
+[PASTE ARTICLE LINK HERE]
+
+Narration is a synthetic voice.
+
+#gta6 #gamedev #gamingnews #takedown #rockstargames
