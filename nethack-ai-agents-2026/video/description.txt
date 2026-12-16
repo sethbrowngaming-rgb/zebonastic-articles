@@ -1,0 +1,16 @@
+AI hackers got stuck playing NetHack. Was it the game?
+
+A security company called Tracebit hid an access key inside NetHack, then gave AI agents two hours to hack a test AWS account. In the main test, level three of the game had no stairs down.
+
+Agents facing that trap completed 21% fewer attack objectives and ran 2.7x as long (74 runs vs. 65 with no game, across seven models). One model, GPT-6 Astra, barely changed.
+
+The catch: the comparison group had no trap at all. So the study can't tell us whether it was the video game, or whether any unwinnable task with a prize attached would do the same. It's also vendor research: Tracebit sells decoy-based security products.
+
+Full article, charts and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/nethack-ai-agents-2026/the-level-with-no-stairs.html
+
+Primary source: https://agentic.tracebit.com/agents-play-games/
+
+Narration is a synthetic voice.
+
+#AI #cybersecurity #NetHack #gaming #Shorts
