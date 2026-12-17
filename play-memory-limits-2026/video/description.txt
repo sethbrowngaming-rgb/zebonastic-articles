@@ -1,0 +1,16 @@
+Google Play will start judging your Android game's memory use on February 15, 2027.
+
+On a 4 GB phone, the limit for a game on screen is 2.25 GB (90th percentile). Games that miss the requirements can lose visibility, have updates limited, or have new installs paused.
+
+One detail that's easy to miss: a copy of Google's help page from November said Play would look at the last 28 days of data. The requirements page that's live on December 16 says a rolling 7 days. A shorter window means a bad update can put you over the line sooner, and a fix can clear you sooner.
+
+What we don't know: why the window changed, or exactly how Google combines the seven daily values. The requirements page is marked as a preview, so it could change again. The day 3 vs. day 12 comparison in the video is a worked example with invented numbers.
+
+Full article, charts and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/play-memory-limits-2026/the-seven-day-window.html
+
+Primary source: https://support.google.com/googleplay/android-developer/answer/18852573
+
+Narration is a synthetic voice.
+
+#gamedev #androiddev #GooglePlay #indiedev #Shorts
