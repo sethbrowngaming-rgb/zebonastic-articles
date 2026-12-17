@@ -1,0 +1,117 @@
+<p class="kicker">GAME RESEARCH WRITER · DECEMBER 16, 2026</p>
+<h1>The Seven-Day Window: How Google Play Will Judge Your Game’s Memory Use</h1>
+<p class="dek">From February 15, an Android game that uses too much RAM can lose visibility on Google Play. The gigabyte limits have been public since late summer. The length of time Google looks before it decides has changed since then, from 28 days to seven.</p>
+
+<h2>1. Introduction</h2>
+<p>On December 9, Google Play told developers that they have until February 15, 2027 to bring their apps and games under new memory limits. Those that miss the deadline may get reduced visibility, limits on how they ship updates, or a pause on new installs.<a href="#s1">1</a></p>
+<p>The obvious way into a rule like this is the numbers: how many gigabytes, on which phones. They matter and they are below. But a limit on a percentile is only half a rule. The other half is the period it is measured over, and that half moved.</p>
+<p>A copy of Google’s help page captured on November 30 says Play would evaluate these metrics on the last 28 days of data.<a href="#s3">3</a> The requirements page that was live on December 16 says Play evaluates them on the daily 90th percentile over a rolling seven-day period.<a href="#s2">2</a></p>
+<p>This article asks two questions. How will Google Play decide that a game uses too much memory? And what does a seven-day window change for someone who ships games alone or in a small team?</p>
+
+<h2>2. Context</h2>
+<p>Two separate systems are involved, and they are easy to confuse.</p>
+<p>The first is Android itself. Android 17 introduced per-app memory limits, starting on Pixel phones, and Google said in August that more manufacturers would apply them over the following year. An app over its limit is first pushed into compressed memory, which costs CPU time and can cause stutter, and may then be terminated. Google tied the move partly to rising memory prices, which it said were leading some new phones to hold or cut their RAM.<a href="#s5">5</a></p>
+<p>The second is Google Play. A week after that post, Play announced its own thresholds, attached to the store listing and measured through Android vitals, the performance data Play Console collects from players’ devices.<a href="#s4">4</a> <span class="tag">OBSERVATION</span>Android’s limiter acts on one phone in the moment. Play’s requirement acts on your game’s distribution after the fact.</p>
+<figure><img src="@@fig2@@" alt="Timeline of six dates: August 19 Android announces wider per-app memory limits; August 26 Play announces thresholds; November 30 a copy of Google's help page says 28 days; December 9 Play sets a February 15 deadline; December 16 the live pages say a rolling 7 days; February 15, 2027 enforcement can begin."><figcaption>Figure 1. Four months from announcement to the current text of the rule.</figcaption></figure>
+<p>Play uses two runtime measurements. The main one is <em>anonymous RSS + swap</em>: memory your process holds that is not backed by a file, such as heap allocations, including whatever the system has compressed into zRAM.<a href="#s6">6</a> The second is bitmap memory, the space held by Android bitmap objects.<a href="#s7">7</a></p>
+<p>Both are judged at the 90th percentile, or P90: the value that the heaviest tenth of samples exceed. A game can be comfortable for most of its players and still fail, if the heaviest tenth is heavy enough.</p>
+
+<h2>3. Evidence</h2>
+<h3>The limits</h3>
+<p><span class="tag">OBSERVATION</span>Games get higher limits than apps. On a 4 GB phone a game’s P90 limit is 2.25 GB while it is on screen and 2 GB in the background. On a 16 GB phone those figures are 5 GB and 3.5 GB. No limit is set for devices reporting under 3,200 MB or over 18,432 MB of total memory, and none for the cached state.<a href="#s2">2</a></p>
+<figure><img src="@@fig1@@" alt="Bar chart of Google Play's memory limits for games by phone RAM. Foreground limits are 2.25, 2.75, 3.5, 4 and 5 GB on 4, 6, 8, 12 and 16 GB phones. Background and user-perceived service limits are 2, 2.5, 2.75, 3.2 and 3.5 GB."><figcaption>Figure 2. The RAM limit depends on the phone and on what the game is doing.</figcaption></figure>
+<p>Google notes that the total memory a device reports can be lower than the RAM printed on the box, so the tier a phone lands in is defined by the reported figure.<a href="#s2">2</a></p>
+<p>Bitmap limits are the same for apps and games on every RAM tier: 200 MB in the background, 200 MB in a state Google calls user-perceived services, and 400 MB when cached. There is no bitmap limit in the foreground.<a href="#s2">2</a> Each state that has a threshold is evaluated independently.<a href="#s7">7</a> Passing while the game is on screen says nothing about the other states.</p>
+<p>Which column applies to you is decided by the category you chose in Play Console. Google says that switching to the games category to get the higher limits, when it does not reflect what the product is, violates its Metadata policy.<a href="#s2">2</a></p>
+<p>There is also a code-size rule with the same date. It applies only to games with more than 50 MB of DEX code (10 MB for apps), and requires 25% coverage on the obfuscation, optimization and shrinking measures that are available for the build.<a href="#s2">2</a></p>
+
+<h3>The window</h3>
+<p><span class="tag">OBSERVATION</span>The August announcement gave the month and linked to a help page for the details.<a href="#s4">4</a> A copy of that page retrieved on November 30 states that Play uses the last 28 days of data, as it does for existing Android vitals thresholds, and that memory data is evaluated from Android 13.<a href="#s3">3</a> Independent summaries published in August and September describe the same 28-day rule.<a href="#s10">10</a><a href="#s11">11</a></p>
+<p>I read both the US and UK English versions of that page on December 16. Neither mentions 28 days. Both now send the reader to a new Product Requirements page.<a href="#s3">3</a> That page says Play evaluates the metrics on the daily P90 in Android vitals over a rolling seven-day period, and that the memory metrics are reported on Android 16 and later.<a href="#s2">2</a></p>
+<figure><img src="@@table1@@" alt="Table comparing Google's rule before the December update and live on December 16: 28 days of data became daily P90 over a rolling 7-day period; data from Android 13 up became metrics reported on Android 16 and up; From February 2027 became February 15, 2027; the rule moved from the technical quality page to a Product Requirements page marked Preview."><figcaption>Table 1. Four differences between the two versions of the text.</figcaption></figure>
+<p>I found no changelog or post from Google calling attention to the change in window. The December 9 announcement gives the deadline and points to the thresholds; it does not discuss the period.<a href="#s1">1</a></p>
+
+<h3>Why the length matters</h3>
+<p><span class="tag">INTERPRETATION</span>A short window reacts faster in both directions. Consider an invented game whose daily P90 sits at a safe 2.0 GB on 4 GB phones. It ships an update with a leak that lifts the figure to 2.6 GB, and the developer fixes it two weeks later.</p>
+<p>If each window is scored as the average of its daily values, a seven-day window puts that game over the 2.25 GB line on day 3 and keeps it there until day 18. A 28-day window does not put it over until day 12, when the bad build has nearly run its course, and then keeps it there until day 30.</p>
+<figure><img src="@@fig3@@" alt="Line chart of a hypothetical game, not measured data. After a bad update the 7-day average rises quickly above the 2.25 GB limit and is over it from day 3 to day 18. The 28-day average rises slowly and is over the limit from day 12 to day 30."><figcaption>Figure 3. A worked example with invented numbers. Google has not published how it combines the seven daily values, so the exact days depend on an assumption.</figcaption></figure>
+<p>For a studio with a QA department, that may be a minor difference. For a solo developer who checks Play Console every couple of weeks, the first case can begin and be well advanced between two logins.</p>
+
+<h3>The dashboard can show a different period from the verdict</h3>
+<p><span class="tag">OBSERVATION</span>Google’s documentation for bitmap memory, updated December 16, says the metric’s detail page opens on a 28-day rolling summary by default and offers a 7-day view, while bad-behavior findings are generated over the rolling seven days.<a href="#s7">7</a> For the main RAM metric, the documentation describes a timeline of daily percentiles alongside the most recent daily P50 and P90.<a href="#s6">6</a></p>
+<p><span class="tag">OPINION</span>The practical reading: do not clear yourself on a 28-day summary. Before February 15 I would do five things.</p>
+<ol>
+<li>Open Android vitals, find the Memory section, and switch any summary that offers it to the 7-day view.</li>
+<li>Read the daily P90 line for each RAM tier separately. An overall figure can hide one bad tier.</li>
+<li>Read each app state separately, including the two that are not “playing”.</li>
+<li>Compare P99 with P50. Google says a ratio of 3.5 or more points to a likely leak in long sessions, with exceptions.<a href="#s6">6</a></li>
+<li>Look again within a week of every release, since a week is now the unit.</li>
+</ol>
+
+<h3>What failing can cost</h3>
+<p>Google’s enforcement page for Product Requirements lists seven possible actions, from a warning to removal, and says it will email the developer with steps to fix the problem or appeal.<a href="#s8">8</a></p>
+<figure><img src="@@table2@@" alt="Table of the seven enforcement actions Google lists: console warning, limited visibility, limited regions, update limits, paused acquisitions, rejection of a new app or update, and removal from Google Play."><figcaption>Table 2. The list is general to Product Requirements. It is not a published escalation ladder for memory.</figcaption></figure>
+<p>Games in or aiming for Google’s Level Up program have a further stake: once enforcement is in effect, meeting all the memory thresholds is a condition of qualifying and staying eligible.<a href="#s9">9</a></p>
+
+<h2>4. Case studies</h2>
+<p>I did not have a flagged game to examine. Both cases below are built from mechanics Google has documented, and are labeled accordingly.</p>
+
+<h3>Case A: the loading screen that never really ends</h3>
+<p><strong>Verified mechanics.</strong> Google’s memory guide for Unity developers states that Unity’s allocators keep freed memory pages for reuse and do not return them to the operating system right away, so baseline memory tends to reflect the highest peak a session has reached.<a href="#s12">12</a></p>
+<p><strong>Developer statement.</strong> The same guide recommends preventing spikes over relying on cleanup afterward, and names oversized AssetBundles, hard asset references and uncompressed audio among the causes.<a href="#s12">12</a></p>
+<p><strong>Design analysis.</strong> <span class="tag">INTERPRETATION</span>In such an engine, a brief spike during loading may raise the samples taken for the rest of the session. A studio that profiles gameplay and skips the first load could measure the wrong thing.</p>
+<p><strong>Limitations.</strong> The guide describes Unity. It is not evidence about how Godot, Unreal or a custom engine behaves, and I measured no game.</p>
+<p><strong>Counterargument.</strong> A peak only matters if it is large enough to approach the limit. Plenty of 2D games may never come within a gigabyte of it, in which case the retention is irrelevant to this rule.</p>
+
+<h3>Case B: the player who presses Home</h3>
+<p><strong>Verified mechanics.</strong> Android vitals assigns each sample to a state using a priority score the system gives the process. When a player leaves a single-process app, Android briefly holds it at the score for user-perceived services while <code>onPause()</code> and <code>onStop()</code> run. Google’s documentation says a sample taken then lands in the user-perceived services bucket.<a href="#s6">6</a></p>
+<p><strong>Developer statement.</strong> Google’s requirements FAQ tells developers to release resources in <code>onTrimMemory()</code>, including by using the game engine to do so.<a href="#s2">2</a></p>
+<figure><img src="@@fig4@@" alt="Diagram of one game on a 4 GB phone moving through three memory buckets. While playing it is in Foreground with a 2.25 GB limit. For a moment after the player presses Home it is in User-perceived services with a 2 GB limit. Once stopped it is Cached, with no RAM limit and a 400 MB bitmap limit."><figcaption>Figure 4. The strictest of the three RAM limits can apply for a moment as the player leaves.</figcaption></figure>
+<p><strong>Design analysis.</strong> <span class="tag">INTERPRETATION</span>A game holding 2.2 GB on a 4 GB phone is under its foreground limit. If it is sampled on the way out, before it has let anything go, that same 2.2 GB is over the user-perceived services limit. A game with no background service of any kind can therefore contribute samples to a bucket its developer may assume does not apply.</p>
+<p><strong>Limitations.</strong> Google describes the transition as brief. I found no figure for how often a sample falls inside it, and a P90 moves only if enough samples do.</p>
+<p><strong>Counterargument.</strong> This may be a rounding error for nearly every game. The mechanism is documented; its practical size is not.</p>
+
+<h2>5. Counterarguments and alternative interpretations</h2>
+<h3>The strongest opposing view</h3>
+<p>For most independent games, this rule may be a non-event. The limits are high: a game can hold more than half the advertised RAM of a 4 GB phone before its foreground limit is reached. Phones reporting under 3,200 MB of memory have no limit at all. A small 2D game could sit far below every line in Figure 2, and for that game the difference between a 7-day and a 28-day window is academic.</p>
+<p>The evidence is consistent with this view. Google gave games more room than apps, and I found no published estimate from Google of how many titles currently fail.<a href="#s2">2</a><a href="#s4">4</a></p>
+<h3>Where this article’s argument is weak</h3>
+<p>I have treated the shorter window as consequential without any data on how often games come near the thresholds. The worked example was built to cross the line. A game that jumped from 1.2 GB to 1.8 GB would be flagged under neither window.</p>
+<h3>Alternative explanations for the change</h3>
+<p>It would be easy to write that Google tightened the rule. The sources do not support that sentence as a statement of intent. They document that the text changed. They do not establish why.</p>
+<figure><img src="@@table3@@" alt="Table of four explanations for the change from 28 to 7 days: Google tightened the rule; the August text was boilerplate from other vitals; the change is tied to which Android versions report data; or the two numbers describe different steps, display versus findings. Each row lists what supports it and what is unknown."><figcaption>Table 3. Four readings of the same edit. None is confirmed by Google.</figcaption></figure>
+<h3>Unresolved questions</h3>
+<p>Google’s pages do not say how seven daily P90 values become one finding, how many samples a game needs before it is judged, or how long a restriction lasts after a fix ships. There is also a wording difference that may or may not matter: Google’s Level Up guidelines, updated December 11, say the requirements apply across all Android versions,<a href="#s9">9</a> while the requirements page says the memory metrics are reported on Android 16 and later.<a href="#s2">2</a> Both can be true if older devices simply contribute no data.</p>
+
+<h2>6. Limitations</h2>
+<ul>
+<li>I did not test a game, and I did not look inside a Play Console account with flagged metrics. Descriptions of the console come from Google’s documentation.</li>
+<li>The “before” wording comes from a stored copy of Google’s page dated November 30, corroborated by third-party summaries. I did not see that version live, and I do not know the date it was replaced.</li>
+<li>The requirements and enforcement pages are both titled “Preview,” and Google said in August that it expects the thresholds to change over time.<a href="#s4">4</a> Check the live pages before making a release decision.</li>
+<li>Figure 3 is arithmetic on invented numbers under a stated assumption. It is not a measurement and not a prediction.</li>
+</ul>
+
+<h2>7. Conclusion</h2>
+<figure><img src="@@table4@@" alt="Summary table. We know enforcement can start February 15, 2027 and uses daily P90 over a rolling 7 days. We think a short bad release is more likely to be flagged than under the 28-day rule. We don't know why the window changed, how daily values are combined, how much data is needed, or how many games are over the limits."><figcaption>Table 4. The article in three rows.</figcaption></figure>
+<h3>What we know</h3>
+<p>Google Play will begin enforcing memory limits on phones and tablets on February 15, 2027. Games have their own limits, set by RAM tier and app state. The requirements page live on December 16 evaluates daily P90 values over a rolling seven-day period. An earlier version of Google’s guidance described 28 days.</p>
+<h3>What we think</h3>
+<p>For a game that lives near its limit, the seven-day window makes a single bad release more dangerous and a prompt fix more valuable. That makes “watch the week after you ship” a better habit than “check the monthly numbers.” For a game far from its limit, probably nothing changes.</p>
+<h3>What we don’t know</h3>
+<p>Why the window changed. How Google turns seven days into a verdict. How a game with a few hundred players will be treated. And how many games will actually be affected on February 16, which is the number that would tell us whether this was a major rule or a minor one.</p>
+
+<h2>8. Sources</h2>
+<ol class="sources">
+<li id="s1">Google Play Console Help. “Developer Program announcement: December 9, 2026.” <a href="https://support.google.com/googleplay/android-developer/answer/19029379">support.google.com/googleplay/android-developer/answer/19029379</a> (Tier 1)</li>
+<li id="s2">Google Play Console Help. “Preview: Memory Usage Optimization.” Read December 16, 2026. <a href="https://support.google.com/googleplay/android-developer/answer/18852573">support.google.com/googleplay/android-developer/answer/18852573</a> (Tier 1)</li>
+<li id="s3">Google Play Console Help. “Play Console technical quality requirements.” Stored copy of the UK English page retrieved November 30, 2026; live US and UK English pages read December 16, 2026. <a href="https://support.google.com/googleplay/android-developer/answer/17492799">support.google.com/googleplay/android-developer/answer/17492799</a> (Tier 1; the earlier wording is from the stored copy)</li>
+<li id="s4">Raghavendra Hareesh Pottamsetty. “Elevating app quality: Reducing memory usage and improving device migration.” Android Developers Blog, August 26, 2026. <a href="https://android-developers.googleblog.com/2026/08/app-quality-memory-optimization-secure-onboarding.html">android-developers.googleblog.com</a> (Tier 1)</li>
+<li id="s5">Blair Harmon. “Preparing your app for broader memory limits.” Android Developers Blog, August 19, 2026. <a href="https://android-developers.googleblog.com/2026/08/app-broader-memory-limits.html">android-developers.googleblog.com</a> (Tier 1)</li>
+<li id="s6">Android Developers. “Memory usage (anonymous RSS + swap),” Android vitals. Last updated December 1, 2026. <a href="https://developer.android.com/google/play/vitals/memory-usage">developer.android.com/google/play/vitals/memory-usage</a> (Tier 1)</li>
+<li id="s7">Android Developers. “Bitmap memory usage,” Android vitals. Last updated December 16, 2026. <a href="https://developer.android.com/google/play/vitals/bitmap-memory-usage">developer.android.com/google/play/vitals/bitmap-memory-usage</a> (Tier 1)</li>
+<li id="s8">Google Play Console Help. “Preview: Product Requirements Enforcement.” Read December 16, 2026. <a href="https://support.google.com/googleplay/android-developer/answer/18948494">support.google.com/googleplay/android-developer/answer/18948494</a> (Tier 1)</li>
+<li id="s9">Android Developers. “Google Play Games: Revamped Level Up guidelines.” Last updated December 11, 2026. <a href="https://developer.android.com/games/guidelines">developer.android.com/games/guidelines</a> (Tier 1)</li>
+<li id="s10">App Growth Kit. “Google Play Quality Requirements: Memory, Bitmaps, R8.” August 2026. <a href="https://appgrowthkit.com/blog/google-play-quality-requirements/">appgrowthkit.com/blog/google-play-quality-requirements</a> (Tier 3; used only to corroborate the earlier wording)</li>
+<li id="s11">daily.dev. “Google Play’s 2027 app quality requirements.” September 2026. <a href="https://daily.dev/posts/google-play-s-2027-app-quality-requirements-r9cg51bcv">daily.dev</a> (Tier 3; used only to corroborate the earlier wording)</li>
+<li id="s12">Android Developers. “Unity game memory optimization on Android.” <a href="https://developer.android.com/games/engines/unity/unity-reduce-memory">developer.android.com/games/engines/unity/unity-reduce-memory</a> (Tier 1)</li>
+</ol>
