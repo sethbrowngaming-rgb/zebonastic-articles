@@ -1,0 +1,127 @@
+<p class="kicker">ZEBONASTIC · ANALYSIS · DECEMBER 18, 2026</p>
+<h1>Does Unity 7 Break Anything? The First Beta Against Unity’s Own Promise</h1>
+<p class="dek">In July, Unity said moving to Unity 7 would need no rebuilding and break nothing. The public beta opened on December 14 with release notes. This article reads the promise and the notes side by side, and marks where the documents stop.</p>
+
+<h2>1. Introduction</h2>
+<p>On July 21, 2026, Unity announced Unity 7 and said it would not require a traditional upgrade from Unity 6: no rebuilding, no new language to learn, and “nothing broken in the transition.”<a href="#s1">1</a> Game Developer reported the same promise as an update path that would not break existing builds.<a href="#s4">4</a> The public beta, 7000.0.0b1, opened on December 14,<a href="#s20">20</a> and a second beta, b2, was published by December 18.<a href="#s11">11</a> Both come with release notes.</p>
+<p><strong>The central question:</strong> how does the July promise line up with what the beta’s own release notes list as removed or changed?</p>
+<p><strong>Scope.</strong> This is a reading of documents. Unity’s own pages (press release, manuals, staff posts, release notes) are treated as primary evidence and trade press as secondary. I did not install the beta or open a project in it, so the article can say what Unity’s documents state and leave open, but it cannot say how many projects will break.</p>
+<figure><img src="@@fig1@@" alt="Timeline from March 2026 to the planned 2027 release showing the staff updates, the July 21 announcement, the October alpha, the December 9 Unity 6.7 LTS release and the December 14 beta."><figcaption>Figure 1. The dated record, from the first staff plans to the planned release.<a href="#s8">8</a><a href="#s7">7</a><a href="#s24">24</a><a href="#s5">5</a></figcaption></figure>
+
+<h2>2. Context</h2>
+<h3>What Unity says Unity 7 is</h3>
+<p>Unity describes Unity 7 as a direct continuation of the Unity 6 architecture.<a href="#s1">1</a> A central technical change is the script runtime: the engine moves from Mono to CoreCLR, the .NET runtime.<a href="#s3">3</a><a href="#s20">20</a> Adam Smith, Unity’s senior vice president of product for the engine, told Game Developer that foundational pieces such as CoreCLR and Surface Cache GI are “shipped and production-verified” inside Unity 6 before they reach Unity 7.<a href="#s4">4</a></p>
+<p><span class="tag">OBSERVATION</span>The sources show a more staged picture for CoreCLR. In Unity 6.7 the CoreCLR desktop players were a public experimental release, limited to the .NET Standard 2.1 API and C# 9, and Unity staff wrote that “experimental releases are not supported.”<a href="#s7">7</a> The 6.7 manual adds that the Editor itself still ran scripts on Mono.<a href="#s15">15</a> A March 2026 staff update had placed a CoreCLR Editor and a non-experimental desktop player in a Unity 6.8 alpha;<a href="#s8">8</a> by July, Unity described CoreCLR as arriving in Unity 7.<a href="#s3">3</a> The available sources document this sequence but do not establish what that statement covered for each component, or why the 6.8 plan became Unity 7.</p>
+
+<h3>One promise, several wordings</h3>
+<p><span class="tag">OBSERVATION</span>Unity’s own pages state the promise at different strengths (Table 1). The press release lists no breaking changes as one of five pillars.<a href="#s1">1</a> On December 18 the landing page heading added the qualifier major, and its FAQ asks what that phrase means, but no answer text could be retrieved; elsewhere the page says the upgrade is “designed to feel like the 6.x upgrades you’ve already done.”<a href="#s2">2</a> No page I read defines what counts as breaking. A search-engine excerpt of the same landing page showed the heading without the qualifier, so the page text may have changed.<a href="#s2">2</a></p>
+<figure><img src="@@table1@@" alt="Table comparing how five Unity pages word the promise: the July press release, the landing page, the 6.6 announcement, the 6.7 LTS blog and the 6.7 manual page on CoreCLR."><figcaption>Table 1. Five Unity statements, paraphrased.<a href="#s6">6</a><a href="#s15">15</a></figcaption></figure>
+<p>The July keynote recap also says Unity had already published an upgrade guide, put Project Auditor into Unity 6 so developers could find compatibility issues, and tested its compatibility with 68 of the most popular Asset Store packages.<a href="#s3">3</a> Both the press release and the recap carry the usual language that plans and timing may change.<a href="#s1">1</a><a href="#s3">3</a></p>
+
+<h2>3. Evidence</h2>
+<h3>3.1 What the beta notes list</h3>
+<p><span class="tag">OBSERVATION</span>Release notes from alpha 7 through beta 2 include several removals (Table 2). Alpha 7 lists support for Mono desktop players as “Remove support for mono desktop players.”<a href="#s10">10</a> The beta notes remove the Mono-based Editor and macOS Intel (x64) support for both Editor and Player.<a href="#s11">11</a> In graphics, the Progressive CPU Lightmapper is removed, the lightmapper in use now follows the Default Light Baker setting, and the <code>LightingSettings.lightmapper</code> property is deprecated.<a href="#s10">10</a><a href="#s11">11</a> The Managed Stripping level Low is gone from Player settings; a project that used it opens on Minimal, which may make builds larger.<a href="#s11">11</a> The Entities Journaling window and API are removed.<a href="#s10">10</a> Alpha 7 also lists an update to IL2CPP’s <code>Math.Pow</code> and <code>MathF.Pow</code> to match .NET behavior; the notes do not say which results differ.<a href="#s10">10</a></p>
+<figure><img src="@@table2@@" alt="Table of seven changes in the Unity 7 release notes with what each note says and any earlier notice: Mono desktop players, Mono Editor, macOS Intel, Managed Stripping Low, Progressive CPU Lightmapper, Entities Journaling and Math.Pow."><figcaption>Table 2. Removals and changes in the Unity 7 notes, with earlier notice where the sources show one.<a href="#s9">9</a><a href="#s12">12</a><a href="#s13">13</a></figcaption></figure>
+
+<h3>3.2 Most were announced first</h3>
+<p><span class="tag">OBSERVATION</span>Six of the seven lines in Table 2 have an earlier notice in the sources I read (Figure 2). A Unity staff post said Intel Mac support would be deprecated in 6.6 and 6.7 and unavailable from 6.8, with 6.7 LTS supported on Intel Macs for two years after release.<a href="#s9">9</a> A June staff update called 6.7 LTS the last release built on Mono.<a href="#s7">7</a> The Unity 7 notes say the Entities Journaling window was deprecated in 6.5.<a href="#s10">10</a> The managed code stripping manual flags Low for future deprecation,<a href="#s12">12</a> and the 6.7 beta manual says the Progressive CPU Lightmapper is deprecated and will be removed.<a href="#s13">13</a> The exception is the <code>Math.Pow</code> line, for which I found no earlier notice.</p>
+<figure><img src="@@fig2@@" alt="Chart of five removals showing the Unity version of the earlier notice, from 6.0 to 6.7, and the removal listed in the Unity 7 notes: Intel Mac, Entities Journaling, Mono players, CPU Lightmapper and Low stripping."><figcaption>Figure 2. Version of the earlier notice for five of the removals.</figcaption></figure>
+<p><span class="tag">INTERPRETATION</span>Notice answers a fairness question, not a compatibility one. A team that followed the staff posts had warning. A team that read only the July headline did not. And a removal announced ahead of time still has to be handled by someone.</p>
+
+<h3>3.3 Behavior can change without a removal</h3>
+<p><span class="tag">OBSERVATION</span>Two entries change behavior rather than remove a feature: the stripping level moves to Minimal on open,<a href="#s11">11</a> and <code>Math.Pow</code> results are aligned with .NET.<a href="#s10">10</a> Unity’s own guidance points the same way. The 6.6 announcement tells developers planning to migrate that making “minor code changes” is the best preparation.<a href="#s6">6</a> The 6.7 LTS announcement introduces a Project Auditor view that flags code relying on Mono-specific behavior, so it can be resolved before moving to Unity 7.<a href="#s5">5</a> The manual page on the CoreCLR back end sends readers to a summary of “breaking changes.”<a href="#s15">15</a></p>
+<p><span class="tag">INTERPRETATION</span>Unity’s upgrade guide for the move from Mono to CoreCLR discusses behavior differences, among them how static state is reset when code reloads and how floating-point results compare.<a href="#s16">16</a> I read the guide in part and through summaries, so this is a pointer to the guide rather than a finding. The evidence is a strong inference at most.</p>
+<figure><img src="@@fig3@@" alt="Bar from admits changes to your code to admits none, with six numbered Unity statements placed along it: the CoreCLR manual page, the 6.6 announcement, the 6.7 LTS blog, the landing page text and heading, and the July press release."><figcaption>Figure 3. Six Unity statements ordered by how much change they admit. This is the article’s interpretation.</figcaption></figure>
+
+<h3>3.4 Unity 6 releases also remove and change things</h3>
+<p><span class="tag">OBSERVATION</span>Removals and default changes appear in Unity 6 release notes too (Table 3): a compressor removed in 6.3, obsolete audio APIs removed in 6.6, and in 6.7 a removed property and two changed defaults.<a href="#s18">18</a><a href="#s25">25</a><a href="#s17">17</a><a href="#s19">19</a> These are examples, not a count.</p>
+<figure><img src="@@table3@@" alt="Table of four changes from Unity 6 release notes: the PVRTC compressor removed in 6.3, obsolete audio APIs removed in 6.6, a UnityWebRequest property removed in 6.7, and two changed defaults in 6.7."><figcaption>Table 3. Changes inside Unity 6 itself.</figcaption></figure>
+<p><span class="tag">INTERPRETATION</span>This supports one reading of the promise: that upgrading to Unity 7 is meant to feel like the point upgrades within Unity 6, which also remove and change things. It is a reading the landing page’s wording allows,<a href="#s2">2</a> not one the press release states.</p>
+
+<h3>3.5 What the beta does not yet document</h3>
+<p><span class="tag">OBSERVATION</span>Alpha 8’s known issues list a crash with a <code>BadImageFormatException</code> when upgrading a project from Unity 6 to 7000.0.0a5 or later (UUM-156142).<a href="#s14">14</a> I did not establish whether it is fixed in the beta. The 7000.0 manual says upgrade information will be published when Unity 7.0 exits beta,<a href="#s23">23</a> so I read no official Unity 7 upgrade guide, only the CoreCLR guide.<a href="#s16">16</a> Unity’s beta page asks developers to back up a project before running it in a beta.<a href="#s26">26</a></p>
+
+<h2>4. Case studies</h2>
+<h3>Case A: Managed Stripping level “Low”</h3>
+<p><strong>Verified mechanics.</strong> The beta removes Low from the Player setting. Projects that used it open on Minimal, which may increase build size.<a href="#s11">11</a></p>
+<p><strong>Developer statements.</strong> Unity’s manual had flagged Low for future deprecation.<a href="#s12">12</a> I found no statement on why it was removed.</p>
+<p><strong>Design analysis.</strong> <span class="tag">INTERPRETATION</span>According to the notes, the setting changes on its own when the project opens, so nothing has to be rebuilt by hand. That fits a narrow reading of the promise. It is also a behavior change that a broad reading would not expect: the build output can differ from before, and the notes say so.</p>
+<p><strong>Competing explanations for the removal.</strong> One is the earlier plan to deprecate it.<a href="#s12">12</a> Another is an issue-tracker entry reporting errors when building with CoreCLR at Low or higher, reproducible in 6000.7.0a2, but not at Disabled or Minimal.<a href="#s22">22</a> No source ties the removal to that entry. The available sources document the removal but do not establish the reason.</p>
+<p><strong>Limitations.</strong> The line was read as an excerpt of the beta notes.</p>
+
+<h3>Case B: the Progressive CPU Lightmapper</h3>
+<p><strong>Verified mechanics.</strong> The notes remove the Progressive CPU Lightmapper; the lightmapper in use follows the Default Light Baker setting; <code>LightingSettings.lightmapper</code> is deprecated.<a href="#s10">10</a><a href="#s11">11</a></p>
+<p><strong>Developer statements.</strong> The 6.7 beta manual says it is deprecated and will be removed in a future release.<a href="#s13">13</a></p>
+<p><strong>Design analysis.</strong> <span class="tag">INTERPRETATION</span>A scene that was baked with the CPU lightmapper will use whichever baker the setting names. The excerpt I could read did not say whether existing baked lighting is rebaked automatically or how the result differs, so I make no claim about visual output.</p>
+<p><strong>Limitations.</strong> The removal line was truncated in the excerpt I read.</p>
+
+<h3>Case C: Mono, CoreCLR and the promise of no new language</h3>
+<p><strong>Verified mechanics.</strong> Mono desktop players and the Mono-based Editor are removed, and the engine runs scripts on CoreCLR.<a href="#s10">10</a><a href="#s11">11</a> C# remains the language in every source I read.</p>
+<p><strong>Developer statements.</strong> Unity said 6.7 LTS is the last Mono release,<a href="#s7">7</a> and offered Project Auditor,<a href="#s5">5</a> an upgrade guide<a href="#s16">16</a> and compatibility testing of popular packages<a href="#s3">3</a> as preparation.</p>
+<p><strong>Design analysis.</strong> <span class="tag">INTERPRETATION</span>A runtime change can alter behavior without changing the language. A promise of no new language can be true while code that relied on Mono-specific behavior needs attention. Unity’s own tooling treats that as expected.<a href="#s5">5</a></p>
+<p><strong>Limitations.</strong> I ran no project through Project Auditor or the beta.</p>
+
+<h2>5. Counterarguments and alternative interpretations</h2>
+<h3>The strongest opposing view</h3>
+<p>Unity’s best defense is that the promise concerns the architecture and the path, not the absence of any change. It calls Unity 7 a direct continuation of Unity 6<a href="#s1">1</a> and describes the upgrade as designed to feel like earlier 6.x ones,<a href="#s2">2</a> and Table 3 shows those earlier upgrades also removed and changed things. Six of seven items in Table 2 were announced ahead of time. A studio that cannot move can stay on 6.7 LTS, which carries two years of support<a href="#s21">21</a> and keeps Intel Mac support for the same period.<a href="#s9">9</a> Unity also shipped Project Auditor,<a href="#s5">5</a> an upgrade guide<a href="#s16">16</a> and package compatibility testing<a href="#s3">3</a> before the beta.</p>
+<h3>The critic’s view</h3>
+<p>A critic would point to the press release’s absolute wording, which says nothing broken.<a href="#s1">1</a> A developer who read that would not expect to need an auditor, a guide and small code edits,<a href="#s6">6</a> and Unity’s own manual speaks of breaking changes under CoreCLR.<a href="#s15">15</a> Dropped platform support is more than an API tweak for a studio whose build target is Intel Macs or Mono desktop players. The landing page’s unanswered FAQ on what counts as major<a href="#s2">2</a> leaves the definition to Unity.</p>
+<h3>Other explanations for the gap in wording</h3>
+<ul>
+<li><strong>Audience.</strong> One hypothesis is that a press release for investors and press is written more loosely than manuals for developers. The sources do not say whether this is the reason.</li>
+<li><strong>Narrow versus broad.</strong> The phrase about nothing being broken may mean a project opens and runs, not that no setting or behavior changes. The notes fit this reading.</li>
+<li><strong>Timing.</strong> The technical pages are newer than the July release. The sources do not show whether the wording changed in between.</li>
+</ul>
+<h3>Weaknesses in this article’s argument</h3>
+<p>I did not run a project. The release notes were read as excerpts. The word breaking has no published definition, so every judgment about the promise depends on a reading. The beta is not the final release, and the notes can change before launch.</p>
+<h3>Unresolved questions</h3>
+<p>What Unity counts as a breaking change; how many real projects need edits; whether the <code>BadImageFormatException</code> crash is fixed in the beta;<a href="#s14">14</a> what Smith’s statement about CoreCLR being verified covered;<a href="#s4">4</a> and whether the official upgrade guide will treat the items in Table 2 as breaking.<a href="#s23">23</a></p>
+
+<h2>6. Limitations</h2>
+<ul>
+<li>Unity’s release-notes pages draw their text with JavaScript. I read the notes as search-engine excerpts, so each cited line is real but the surrounding notes were not read in full.</li>
+<li>The landing page text can change. A fetch on December 18 and a search excerpt of the same address differed on the heading.</li>
+<li>The upgrade guide was read in part and through summaries. The July keynote recap was read through translated copies for its upgrade-guide and package-testing lines.</li>
+<li>Documentation pages can be edited after the fact. The first date of the manual notes on stripping and the lightmapper was not checked.</li>
+<li>Single-source claims, such as removal of Android Mono players and a Cloud Diagnostics removal, were left out because no primary line could be read.</li>
+<li>Forum reports of upgrade trouble are community evidence and are not used here.</li>
+</ul>
+
+<h2>7. Conclusion</h2>
+<h3>What we know</h3>
+<p>Unity said in July that the upgrade needs no rebuilding and breaks nothing.<a href="#s1">1</a> The beta notes list removed Mono desktop players, a removed Mono-based Editor, dropped Intel Mac support, a removed lightmapper and a removed stripping level, plus a changed <code>Math.Pow</code>.<a href="#s10">10</a><a href="#s11">11</a> Most had earlier notice, and Unity 6 releases also remove and change things.</p>
+<h3>What we think</h3>
+<p>The promise is consistent with a narrow reading: projects carry forward and C# stays the language. It is not consistent with a broad reading, because behavior and platform support change and Unity’s own posts tell developers to prepare.<a href="#s5">5</a><a href="#s6">6</a> Whether a given project opens cleanly in the beta was not tested here, and an alpha’s known issues list a crash on upgrade.<a href="#s14">14</a></p>
+<h3>What we don’t know</h3>
+<p>What Unity counts as breaking, how many real projects need edits, whether the notes change before release, and why the 6.8 plan became Unity 7.</p>
+<figure><img src="@@table4@@" alt="Summary table with three rows: what we know, what we think and what we don’t know about Unity 7’s no-breaking-changes promise and the first beta’s release notes."><figcaption>Table 4. Where the evidence stops.</figcaption></figure>
+
+<h2>8. Sources</h2>
+<ol class="sources">
+<li id="s1">Unity, press release “Unity 7 Roadmap Revealed at Unite Seoul,” Seoul dateline July 21, 2026. <a href="https://unity.com/news/unity-7-roadmap-revealed-at-unite-seoul">unity.com/news/unity-7-roadmap-revealed-at-unite-seoul</a> (Tier 1)</li>
+<li id="s2">Unity, “Unity 7” landing page, read December 18, 2026. <a href="https://unity.com/en/releases/unity-7">unity.com/en/releases/unity-7</a> (Tier 1)</li>
+<li id="s3">Adam Smith, “Unite Seoul 2026 Keynote Recap: Announcing Unity 7,” Unity blog, July 21, 2026. <a href="https://unity.com/blog/unite-seoul-keynote-2026-recap">unity.com/blog/unite-seoul-keynote-2026-recap</a> (Tier 1)</li>
+<li id="s4">Game Developer, “Unity unveils Unity 7 roadmap with update path that won’t break your build.” <a href="https://www.gamedeveloper.com/programming/unity-unveils-unity-7-roadmap-with-update-path-that-won-t-break-your-build">gamedeveloper.com</a> (Tier 2)</li>
+<li id="s5">Adam Smith, “Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7,” Unity blog, December 9, 2026. <a href="https://unity.com/blog/unity-6.7-lts-is-now-available">unity.com/blog/unity-6.7-lts-is-now-available</a> (Tier 1)</li>
+<li id="s6">Unity Discussions, “Unity 6.6 is now available.” <a href="https://discussions.unity.com/t/unity-6-6-is-now-available/1735357">discussions.unity.com/t/unity-6-6-is-now-available/1735357</a> (Tier 1)</li>
+<li id="s7">Unity Discussions, “CoreCLR, Scripting, and Serialization Update - June 2026.” <a href="https://discussions.unity.com/t/coreclr-scripting-and-serialization-update-june-2026/1723299">discussions.unity.com/t/…/1723299</a> (Tier 1)</li>
+<li id="s8">Unity Discussions, “CoreCLR, Scripting, and ECS Status Update - March 2026.” <a href="https://discussions.unity.com/t/coreclr-scripting-and-ecs-status-update-march-2026/1711852">discussions.unity.com/t/…/1711852</a> (Tier 1)</li>
+<li id="s9">Unity Discussions, “Unity to Deprecate Intel-based Mac Support Starting with Unity 6.6.” <a href="https://discussions.unity.com/t/unity-to-deprecate-intel-based-mac-support-starting-with-unity-6-6/1721740">discussions.unity.com/t/…/1721740</a> (Tier 1)</li>
+<li id="s10">Unity release notes, 7000.0.0a7 (alpha). <a href="https://unity.com/releases/editor/alpha/7000.0.0a7">unity.com/releases/editor/alpha/7000.0.0a7</a> (Tier 1; read as excerpts)</li>
+<li id="s11">Unity release notes, 7000.0.0b1 and 7000.0.0b2 (beta). <a href="https://unity.com/releases/editor/beta/7000.0.0b1">b1</a>, <a href="https://unity.com/releases/editor/beta/7000.0.0b2">b2</a> (Tier 1; read as excerpts)</li>
+<li id="s12">Unity Manual (6000.0), “Configure managed code stripping.” <a href="https://docs.unity.com/en-us/engine/6000.0/manual/programming-environment/script-compilation/managed-code-stripping/configure">docs.unity.com</a> (Tier 1)</li>
+<li id="s13">Unity Manual (6000.7 beta), “Lightmaps reference.” <a href="https://docs.unity3d.com/6000.7/Documentation/Manual/Lightmaps-reference.html">docs.unity3d.com/6000.7/…/Lightmaps-reference.html</a> (Tier 1)</li>
+<li id="s14">Unity release notes, 7000.0.0a8, known issues. <a href="https://unity.com/releases/editor/alpha/7000.0.0a8">unity.com/releases/editor/alpha/7000.0.0a8</a> (Tier 1)</li>
+<li id="s15">Unity Manual (6000.7), “CoreCLR scripting back end (Experimental).” <a href="https://docs.unity.com/en-us/engine/6000.7/manual/programming-environment/scripting-backends/coreclr">docs.unity.com</a> (Tier 1)</li>
+<li id="s16">Unity Discussions, “Path to CoreCLR, 2026: Upgrade Guide.” <a href="https://discussions.unity.com/t/path-to-coreclr-2026-upgrade-guide/1714279">discussions.unity.com/t/path-to-coreclr-2026-upgrade-guide/1714279</a> (Tier 1; read in part)</li>
+<li id="s17">Unity release notes, 6000.7.0b4. <a href="https://unity.com/releases/editor/beta/6000.7.0b4">unity.com/releases/editor/beta/6000.7.0b4</a> (Tier 1)</li>
+<li id="s18">Unity release notes, 6000.3.0b5. <a href="https://unity.com/releases/editor/beta/6000.3.0b5">unity.com/releases/editor/beta/6000.3.0b5</a> (Tier 1)</li>
+<li id="s19">Unity release notes, 6000.7.0a5. <a href="https://unity.com/releases/editor/alpha/6000.7.0a5">unity.com/releases/editor/alpha/6000.7.0a5</a> (Tier 1)</li>
+<li id="s20">80.lv, “Unity 7 Beta Is Here.” <a href="https://80.lv/articles/unity-7-beta-is-here/">80.lv/articles/unity-7-beta-is-here</a> (Tier 2)</li>
+<li id="s21">GamesBeat, “Unity 6.7 LTS update completes Unity 6 and bridges to Unity 7.” <a href="https://gamesbeat.com/unity-6-7-lts-update-completes-unity-6-and-bridges-to-unity-7/">gamesbeat.com</a> (Tier 2)</li>
+<li id="s22">Unity Issue Tracker, CoreCLR scripting backend with Low or higher managed stripping level. <a href="https://issuetracker.unity.com/issues/23627/missingmethodexception-and-invalidoperationexception-are-thrown-when-building-with-coreclr-scripting-backend-and-low-or-higher-managed-stripping-level">issuetracker.unity.com/issues/23627</a> (Tier 1)</li>
+<li id="s23">Unity Manual (7000.0), front page. <a href="https://docs.unity.com/en-us/engine/7000.0/manual">docs.unity.com/en-us/engine/7000.0/manual</a> (Tier 1)</li>
+<li id="s24">Unity Discussions, “Unity 7.0 Alpha is now available.” <a href="https://discussions.unity.com/t/unity-7-0-alpha-is-now-available/1738310">discussions.unity.com/t/…/1738310</a> (Tier 1)</li>
+<li id="s25">Unity release notes, 6000.6.0a7. <a href="https://unity.com/releases/editor/alpha/6000.6.0a7">unity.com/releases/editor/alpha/6000.6.0a7</a> (Tier 1)</li>
+<li id="s26">Unity, “Unity Beta Program.” <a href="https://unity.com/releases/editor/beta">unity.com/releases/editor/beta</a> (Tier 1)</li>
+</ol>
