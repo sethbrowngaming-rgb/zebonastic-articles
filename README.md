@@ -10,6 +10,7 @@ Each folder holds the article page, its charts and tables (`images/`), a 9:16 sh
 
 | Date | Article | Folder |
 |---|---|---|
+| 2026-12-18 | [Does Unity 7 Break Anything? The First Beta Against Unity’s Own Promise](https://sethbrowngaming-rgb.github.io/zebonastic-articles/unity-7-beta-2026/unity-7-promise-vs-beta-notes.html) | [unity-7-beta-2026](unity-7-beta-2026/) |
 | 2026-12-16 | [The Seven-Day Window: How Google Play Will Judge Your Game’s Memory Use](https://sethbrowngaming-rgb.github.io/zebonastic-articles/play-memory-limits-2026/the-seven-day-window.html) | [play-memory-limits-2026](play-memory-limits-2026/) |
 | 2026-12-16 | [The Level With No Stairs: What a NetHack Trap Actually Did to AI Hacking Agents](https://sethbrowngaming-rgb.github.io/zebonastic-articles/nethack-ai-agents-2026/the-level-with-no-stairs.html) | [nethack-ai-agents-2026](nethack-ai-agents-2026/) |
 | 2026-12-15 | [Eight Tests, One Judge: What Nintendo’s New eShop Rules Can and Can’t Measure](https://sethbrowngaming-rgb.github.io/zebonastic-articles/nintendo-eshop-rules-2026/nintendo-eshop-rules.html) | [nintendo-eshop-rules-2026](nintendo-eshop-rules-2026/) |

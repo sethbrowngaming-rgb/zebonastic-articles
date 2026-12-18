@@ -1,0 +1,14 @@
+In July, Unity said moving to Unity 7 would need no rebuilding and break nothing. The public beta opened December 14. This video reads the promise against the beta's own release notes.
+
+The notes list removed Mono desktop players, a removed Mono-based Editor, dropped Intel Mac support, a removed CPU lightmapper and a removed managed stripping level. Six of the seven changes tracked in the article had earlier notice in Unity's own posts and manuals. Read narrowly (projects carry forward, C# stays the language), the promise fits the notes. Read broadly (nothing to change), it does not.
+
+What we don't know: what Unity counts as a breaking change, how many real projects will need edits, and whether the notes change before release. We did not run the beta, and the release-notes lines were read as search-engine excerpts.
+
+Full article, charts and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/unity-7-beta-2026/unity-7-promise-vs-beta-notes.html
+
+Primary source: https://unity.com/news/unity-7-roadmap-revealed-at-unite-seoul
+
+Narration is a synthetic voice.
+
+#gamedev #Unity #Unity7 #indiedev #Shorts
