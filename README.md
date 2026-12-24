@@ -10,6 +10,7 @@ Each folder holds the article page, its charts and tables (`images/`), a 9:16 sh
 
 | Date | Article | Folder |
 |---|---|---|
+| 2026-12-23 | [Fifteen Hours: What Italy Is Testing in Its Xbox Cloud Gaming Case](https://sethbrowngaming-rgb.github.io/zebonastic-articles/xbox-cloud-cap-italy-2026/xbox-cloud-hours-italy.html) | [xbox-cloud-cap-italy-2026](xbox-cloud-cap-italy-2026/) |
 | 2026-12-22 | [They Received PlayStations: What the Sony Tariff Ruling Decided, and What It Did Not](https://sethbrowngaming-rgb.github.io/zebonastic-articles/ps5-tariff-ruling-2026/ps5-tariff-refund-ruling.html) | [ps5-tariff-ruling-2026](ps5-tariff-ruling-2026/) |
 | 2026-12-19 | [Did Sony’s CEO Say the PS6 Is Delayed? A December 17 Interview Against the Headlines](https://sethbrowngaming-rgb.github.io/zebonastic-articles/sony-ps6-no-rush-2026/sony-ceo-ps6-interview-vs-headlines.html) | [sony-ps6-no-rush-2026](sony-ps6-no-rush-2026/) |
 | 2026-12-18 | [Does Unity 7 Break Anything? The First Beta Against Unity’s Own Promise](https://sethbrowngaming-rgb.github.io/zebonastic-articles/unity-7-beta-2026/unity-7-promise-vs-beta-notes.html) | [unity-7-beta-2026](unity-7-beta-2026/) |
