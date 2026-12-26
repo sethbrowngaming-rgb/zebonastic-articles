@@ -1,0 +1,16 @@
+Headlines say an AI malware attack hit a game archive.
+Let’s take that label apart.
+On December 21, downloads on Vimm’s Lair were swapped for Windows malware.
+Security firm Censys counts five sites.
+Its researchers went through files the attacker left open on a server.
+A person set the goal and gave short orders in Russian.
+An AI agent found a way into each site and changed the downloads.
+Were the holes new? Two were already public.
+One dates from 2022.
+The other had been fixed for 32 days.
+So my read is this: the agent bought range and pace, not a new kind of break-in.
+Which AI model? How much of the work?
+The report doesn’t say.
+Ran a file from there on Windows that day or the next?
+A site moderator says go offline, back up, change passwords and reinstall Windows.
+Full article in the description.

@@ -1,0 +1,12 @@
+Headlines called it an AI malware attack. The published record is more specific: a person set the goal and gave short orders, and an AI agent found ways in and swapped game downloads for Windows malware on Vimm's Lair and four other sites.
+
+I read the security report closely. This video covers who did what, how old two of the holes were, and what nobody has published yet: which AI model was used, and how much of the work it did.
+
+If you ran a file from Vimm's Lair on Windows on December 21 or 22, a site moderator advises going offline, backing up your data, changing your passwords and reinstalling Windows.
+
+Full article, charts and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/vimms-lair-ai-agent-2026/who-was-driving.html
+
+Narration is a synthetic voice.
+
+#gamingnews #retrogaming #cybersecurity #AI #Shorts
