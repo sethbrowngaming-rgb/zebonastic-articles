@@ -1,0 +1,4 @@
+Music: original. Generated from scratch by docs/video.py (plucked triangle wave and a sine bass). No samples, loops or recordings by anyone else, so no license is needed.
+Voice: Kokoro v1.0, preset voice "am_onyx", run on this PC (open model, Apache 2.0). It is the free narration voice of the brutalist.art toolkit, and that toolkit's own loader and pronunciation fixes were used. It is a stock synthetic voice, not a clone made for this video.
+Script: written in the toolkit's "Teardown" register (take the thing apart, name the trade-offs). Facts come from docs/claim-ledger.md, not from the toolkit.
+Fonts on screen: Arial Black, Arial Bold and Consolas Bold, which come with Windows.
