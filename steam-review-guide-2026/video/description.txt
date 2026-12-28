@@ -1,0 +1,12 @@
+Headlines say Valve just set a stricter standard for new Steam games. I took 15 rules from that coverage and looked for the oldest public Valve text behind each one.
+
+Nine trace back to older Valve pages or posts. Two came with a checklist Valve announced on November 3. For four, I found nothing older. One rule even got looser: concept art is now allowed in screenshots, if it is labeled.
+
+The clearest new hurdle is five minutes of play through Steam before a build can be reviewed. I found no numbers from Valve on whether more games are being sent back.
+
+Full article, charts and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/steam-review-guide-2026/written-down.html
+
+Narration is a synthetic voice.
+
+#gamedev #indiedev #Steam #Valve #gamingnews #Shorts
