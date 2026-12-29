@@ -1,0 +1,14 @@
+Headlines say Sony can now train AI on PlayStation players' data. I compared the old privacy policy with the new one, and with the policies of 11 other game and chat companies.
+
+The clause is real. Ten words, in effect since September 29, let Sony use personal information to develop and train AI. The policy does not say which data, which models, or whether training has started. None of the seven privacy choices it lists names AI training.
+
+Of the 12 policies I read, four never mention AI. Five tie it to a use or a type of data. Three, PlayStation included, put neither beside it.
+
+Sony was already using AI for things like payment routing. My read is that the policy is partly catching up, but its words reach further than those tools.
+
+Full article, charts and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/playstation-ai-clause-2026/ten-words-in-version-10.html
+
+Narration is a synthetic voice.
+
+#PlayStation #PS5 #Sony #AI #privacy #gamingnews #Shorts
