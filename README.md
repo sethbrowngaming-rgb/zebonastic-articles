@@ -10,6 +10,7 @@ Each folder holds the article page, its charts and tables (`images/`), a 9:16 sh
 
 | Date | Article | Folder |
 |---|---|---|
+| 2026-12-30 | [One Setting, 82 Gigabytes: Does the Warhounds Explanation Add Up?](https://sethbrowngaming-rgb.github.io/zebonastic-articles/warhounds-install-size-2026/one-setting-82-gigabytes.html) | [warhounds-install-size-2026](warhounds-install-size-2026/) |
 | 2026-12-29 | [Ten Words in Version 10: What PlayStation’s Privacy Policy Says About Training AI, and What It Leaves Out](https://sethbrowngaming-rgb.github.io/zebonastic-articles/playstation-ai-clause-2026/ten-words-in-version-10.html) | [playstation-ai-clause-2026](playstation-ai-clause-2026/) |
 | 2026-12-27 | [Written Down: How Much of Valve’s New Steam Review Guide Is Actually New?](https://sethbrowngaming-rgb.github.io/zebonastic-articles/steam-review-guide-2026/written-down.html) | [steam-review-guide-2026](steam-review-guide-2026/) |
 | 2026-12-26 | [Who Was Driving? What the Record Shows About AI in the Vimm’s Lair Malware Attack](https://sethbrowngaming-rgb.github.io/zebonastic-articles/vimms-lair-ai-agent-2026/who-was-driving.html) | [vimms-lair-ai-agent-2026](vimms-lair-ai-agent-2026/) |
