@@ -1,0 +1,16 @@
+China has a new graphics card with 96 gigabytes of memory.
+On paper, it matches an RTX 5080.
+Then someone filmed it running a benchmark.
+It landed just under an RTX 5060.
+Teraflops are a sum. Cores, times clock speed.
+That’s the most a chip could do. Not what you get.
+In this test, NVIDIA cards get 140 points or more per teraflop.
+This one got 60.
+But don’t trust that score yet, either.
+The test’s maker says to compare approved drivers only.
+Moore Threads isn’t on the list.
+Its 2022 gaming card had almost five times the teraflops of a GTX 1650.
+And about a third of the frame rate.
+So, is it a 5080 or a 5060? The public numbers can’t say.
+Wait for frame rates in real games.
+Full article in the description.
