@@ -1,0 +1,15 @@
+Warhounds went from about 100 GB to 18 GB on Xbox, and the studio blamed one unnecessary build setting. I checked whether that adds up.
+
+The setting has to do with batching, which groups objects so the game can draw them faster. One kind, static batching, saves a separate copy of a shape for every object that uses it. In a game with more than 250 locations, that could reach 82 GB.
+
+What I could check: Microsoft's own catalog lists the new Xbox version at 19.2 billion bytes, which fits the studio's 18 GB.
+What I couldn't: the old 100 GB figure, and which kind of batching the studio meant. Static batching is my reading.
+
+One thing is still open. On Steam, the PC version takes up 75 GB, and the December post doesn't say why.
+
+Full article, charts and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/warhounds-install-size-2026/one-setting-82-gigabytes.html
+
+Narration is a synthetic voice.
+
+#Warhounds #Xbox #PCgaming #gamedev #Unity #gamingnews #Shorts

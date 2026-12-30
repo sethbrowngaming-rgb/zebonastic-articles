@@ -1,0 +1,10 @@
+Warhounds went from about 100 GB to 18 GB on Xbox, and the studio blamed one build setting. I checked whether that adds up.
+
+It's possible. Microsoft's catalog backs up the 18. The old 100 is the studio's number. And on Steam, the PC version still takes up 75 GB.
+
+Full article and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/warhounds-install-size-2026/one-setting-82-gigabytes.html
+
+Narration is a synthetic voice.
+
+#Warhounds
