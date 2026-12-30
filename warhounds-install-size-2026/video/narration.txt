@@ -1,0 +1,18 @@
+Warhounds just went from 100 gigabytes to 18 on Xbox.
+The studio blamed one setting. Let’s take that apart.
+Say a level has a hundred crates.
+Normally, the shape is saved once.
+Static batching saves a copy for every crate.
+That can draw faster.
+But it takes more space, and more memory.
+Warhounds has over 250 locations.
+82 gigabytes is about 330 megabytes in each.
+That’s a lot. It’s also possible.
+Microsoft’s own catalog backs up the 18.
+The old 100 is the studio’s number.
+And it said batching, not which kind. Static is my read.
+On Steam, the PC version still takes up 75.
+The post doesn’t say why.
+So, could one setting do this? Yes.
+Can I prove it did? No.
+Full article in the description.
