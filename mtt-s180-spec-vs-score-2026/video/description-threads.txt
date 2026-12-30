@@ -1,0 +1,10 @@
+China's new 96 GB graphics card, the MTT S180, matches an RTX 5080 on paper. In the one benchmark run I could find, it scored just below an RTX 5060.
+
+Neither number tells you how it plays games. The score came from the company's own event, on a driver that isn't on the benchmark maker's approved list.
+
+Full article and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/mtt-s180-spec-vs-score-2026/spec-sheet-and-score.html
+
+Narration is a synthetic voice.
+
+#GPU

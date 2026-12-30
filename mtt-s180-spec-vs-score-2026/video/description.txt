@@ -1,0 +1,13 @@
+Moore Threads, a Chinese company, has a new graphics card with 96 GB of memory: the MTT S180. On paper it has slightly more computing power than an RTX 5080. In the one benchmark run I could find, it scored just below an RTX 5060. I checked both numbers.
+
+The paper figure, 57.6 teraflops, is the most the chip could do, not a measured speed.
+The score, 3,461 in 3DMark Speed Way, comes from one run filmed at the company's own event. 3DMark's maker says to compare scores only when the cards use drivers on its approved list. I read that page on December 30, and Moore Threads isn't on it.
+
+So the public numbers can't say how fast this card runs games. The company hasn't published a price, a release date or a single game frame rate. The driver is also young, and the score could go up.
+
+Full article, charts and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/mtt-s180-spec-vs-score-2026/spec-sheet-and-score.html
+
+Narration is a synthetic voice.
+
+#MTTS180 #MooreThreads #GPU #PCgaming #RTX5080 #graphicscard #Shorts
