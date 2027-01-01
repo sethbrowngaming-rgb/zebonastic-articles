@@ -1,0 +1,15 @@
+More than 36,000 games came out on Steam in 2026, up 71%. In the same year, new games' share of playtime fell from 14% to 10%. Some reports link the two. I checked five years of Valve's figures and counted the releases myself.
+
+Both numbers hold up. The link between them isn't shown.
+In 2024 releases grew faster than in 2023, and new games' share went up, from 9% to 15%.
+An hour in an extra new game counts toward the new-games share, not against it. A flood could still hurt by hiding better games, but neither number measures that.
+The fall does show at the top. In 2025, 18 of Valve's 100 most-played games were new that year. In 2026 it was 11, or 13 if two entries I couldn't identify were new too.
+
+So the flood may be burying good games. These two numbers can't tell us.
+
+Full article, charts and sources:
+https://sethbrowngaming-rgb.github.io/zebonastic-articles/steam-releases-playtime-2026/more-games-less-playtime.html
+
+Release total from SteamDB. Narration is a synthetic voice.
+
+#Steam #PCgaming #SteamReplay #indiegames #gamedev #Valve #Shorts
