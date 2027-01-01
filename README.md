@@ -10,6 +10,7 @@ Each folder holds the article page, its charts and tables (`images/`), a 9:16 sh
 
 | Date | Article | Folder |
 |---|---|---|
+| 2027-01-01 | [More Games, Less Playtime: Do Steam’s Two 2026 Numbers Belong Together?](https://sethbrowngaming-rgb.github.io/zebonastic-articles/steam-releases-playtime-2026/more-games-less-playtime.html) | [steam-releases-playtime-2026](steam-releases-playtime-2026/) |
 | 2026-12-30 | [The Spec Sheet and the Score: How Fast Is China’s 96 GB Graphics Card?](https://sethbrowngaming-rgb.github.io/zebonastic-articles/mtt-s180-spec-vs-score-2026/spec-sheet-and-score.html) | [mtt-s180-spec-vs-score-2026](mtt-s180-spec-vs-score-2026/) |
 | 2026-12-30 | [One Setting, 82 Gigabytes: Does the Warhounds Explanation Add Up?](https://sethbrowngaming-rgb.github.io/zebonastic-articles/warhounds-install-size-2026/one-setting-82-gigabytes.html) | [warhounds-install-size-2026](warhounds-install-size-2026/) |
 | 2026-12-29 | [Ten Words in Version 10: What PlayStation’s Privacy Policy Says About Training AI, and What It Leaves Out](https://sethbrowngaming-rgb.github.io/zebonastic-articles/playstation-ai-clause-2026/ten-words-in-version-10.html) | [playstation-ai-clause-2026](playstation-ai-clause-2026/) |
